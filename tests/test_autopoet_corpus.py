@@ -1,6 +1,11 @@
 import unittest
 
-from tools.autopoet_corpus import SourceTextParser, line_match, normalize_line
+from tools.autopoet_corpus import (
+    SourceTextParser,
+    _check_url,
+    line_match,
+    normalize_line,
+)
 
 
 class CorpusComparisonTests(unittest.TestCase):
@@ -9,7 +14,9 @@ class CorpusComparisonTests(unittest.TestCase):
 
     def test_html_parser_keeps_block_boundaries(self) -> None:
         parser = SourceTextParser()
-        parser.feed("<article><p>Первая строка</p><p>Вторая<br>третья</p></article>")
+        parser.feed(
+            "<article><p>Первая строка</p><p>Вторая<br>третья</p></article>"
+        )
         self.assertEqual(parser.result(), ["Первая строка", "Вторая", "третья"])
 
     def test_exact_ordered_match(self) -> None:
@@ -35,6 +42,18 @@ class CorpusComparisonTests(unittest.TestCase):
             ["строка три", "строка два", "строка один"],
         )
         self.assertLess(result["matched_line_count"], 3)
+
+    def test_allowlisted_https_url_is_accepted(self) -> None:
+        parsed = _check_url("https://daily.afisha.ru/archive/example")
+        self.assertEqual(parsed.hostname, "daily.afisha.ru")
+
+    def test_plain_http_is_rejected(self) -> None:
+        with self.assertRaises(ValueError):
+            _check_url("http://daily.afisha.ru/archive/example")
+
+    def test_unknown_host_is_rejected(self) -> None:
+        with self.assertRaises(ValueError):
+            _check_url("https://attacker.example/payload")
 
 
 if __name__ == "__main__":
