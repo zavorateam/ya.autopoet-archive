@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Research, compare and validate the Yandex Autopoet corpus.
 
 The project archives historical outputs. It does not reimplement or emulate
@@ -151,7 +150,7 @@ def read_jsonl(path: Path) -> list[dict[str, Any]]:
         except json.JSONDecodeError as exc:
             raise ValueError(f"{path}:{line_no}: invalid JSON: {exc}") from exc
         if not isinstance(row, dict):
-            raise ValueError(f"{path}:{line_no}: JSONL item must be an object")
+            raise TypeError(f"{path}:{line_no}: JSONL item must be an object")
         rows.append(row)
     return rows
 
@@ -162,7 +161,7 @@ def read_registry() -> list[dict[str, Any]]:
     payload = json.loads(REGISTRY.read_text(encoding="utf-8"))
     sources = payload.get("sources")
     if not isinstance(sources, list):
-        raise ValueError("sources/registry.json: sources must be an array")
+        raise TypeError("sources/registry.json: sources must be an array")
     return sources
 
 
@@ -192,7 +191,7 @@ def fetch_source(
     if not isinstance(source_id, str) or not re.fullmatch(r"[a-z0-9][a-z0-9_-]{1,63}", source_id):
         raise ValueError("source id must use lowercase ASCII letters, numbers, '_' or '-'")
     if not isinstance(url, str):
-        raise ValueError(f"{source_id}: missing URL")
+        raise TypeError(f"{source_id}: URL must be a string")
     check_url(url)
     opener = urllib.request.build_opener(SafeRedirectHandler())
     request = urllib.request.Request(
