@@ -59,7 +59,7 @@
 
     python -m tools.autopoet_corpus validate
 
-Скачать объявленные источники (только allowlist HTTPS-хостов):
+Скачать объявленные HTML-источники (только allowlist HTTPS-хостов; PDF и другие форматы с `fetchable=false` помечаются SKIPPED_MANUAL_CAPTURE):
 
     python -m tools.autopoet_corpus fetch
 

@@ -211,10 +211,17 @@ def fetch_source(
 
 def command_fetch(args: argparse.Namespace) -> int:
     sources = read_registry()
-    selected = [s for s in sources if not args.source or s.get("id") in args.source]
-    if not selected:
+    matching = [s for s in sources if not args.source or s.get("id") in args.source]
+    selected = [s for s in matching if s.get("fetchable", True) is not False]
+    skipped = [s for s in matching if s.get("fetchable", True) is False]
+    for source in skipped:
+        print(f"SKIPPED_MANUAL_CAPTURE {source.get('id', '?')}: source format is not supported by HTML fetch")
+    if not matching:
         print("No matching source IDs in sources/registry.json", file=sys.stderr)
         return 2
+    if not selected:
+        print(f"fetch summary: 0 fetched, 0 failed, {len(skipped)} manual-only sources skipped")
+        return 0
     failures = 0
     for source in selected:
         try:
