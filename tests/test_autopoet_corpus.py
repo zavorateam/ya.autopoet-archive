@@ -2,7 +2,7 @@ import unittest
 
 from tools.autopoet_corpus import (
     SourceTextParser,
-    _check_url,
+    check_url,
     line_match,
     normalize_line,
 )
