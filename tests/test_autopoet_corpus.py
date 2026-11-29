@@ -44,16 +44,16 @@ class CorpusComparisonTests(unittest.TestCase):
         self.assertLess(result["matched_line_count"], 3)
 
     def test_allowlisted_https_url_is_accepted(self) -> None:
-        parsed = _check_url("https://daily.afisha.ru/archive/example")
+        parsed = check_url("https://daily.afisha.ru/archive/example")
         self.assertEqual(parsed.hostname, "daily.afisha.ru")
 
     def test_plain_http_is_rejected(self) -> None:
         with self.assertRaises(ValueError):
-            _check_url("http://daily.afisha.ru/archive/example")
+            check_url("http://daily.afisha.ru/archive/example")
 
     def test_unknown_host_is_rejected(self) -> None:
         with self.assertRaises(ValueError):
-            _check_url("https://attacker.example/payload")
+            check_url("https://attacker.example/payload")
 
 
 if __name__ == "__main__":
