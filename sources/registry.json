@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "project": "Yandex Autopoet",
+  "sources": [
+    {
+      "id": "afisha_2014_moscow",
+      "url": "https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/",
+      "title": "«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве",
+      "published_at": "2014-07-04",
+      "publisher": "Афиша Город",
+      "source_kind": "editorial_primary_attribution",
+      "attribution_level": "explicit",
+      "evidence": "Статья прямо называет пять произведений сочинениями Яндекс.Автопоэта; две записи сопоставлены с архивными файлами 170 и 190 построчно.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "kanada_2020_autopoet",
+      "url": "https://kanadakaknado.com/avtopoet/",
+      "title": "Автопоэт",
+      "published_at": "2020-02-25",
+      "publisher": "Канада Как Надо",
+      "source_kind": "explicitly_attributed_republication",
+      "attribution_level": "explicit_context",
+      "evidence": "Публикация прямо говорит о проекте Яндекса, ссылается на yandex.ru/autopoet и воспроизводит строки поисковых запросов; архивный файл 102 совпадает с началом одного блока.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "artabr_2014_autopoet",
+      "url": "https://artabr.ru/yandeks-avtopoet/",
+      "title": "Яндекс.Автопоэт — стихи из поисковых запросов",
+      "published_at": "2014-07-01",
+      "publisher": "ArtAbr",
+      "source_kind": "explicitly_attributed_republication",
+      "attribution_level": "explicit_context",
+      "evidence": "Автор описывает именно Яндекс.Автопоэт и показывает примеры его вывода в нескольких формах: порошок, пушкинский стиль и хокку.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "pcnews_2016_creator_interview",
+      "url": "https://pcnews.ru/news/kak_rabotaet_andeksavtopoet__rasskaz_analitika_andeksa_aleksea_tihonova-712175.html",
+      "title": "Как работает «Яндекс.Автопоэт» — рассказ аналитика Алексея Тихонова",
+      "published_at": "2016-07-20",
+      "publisher": "PCNEWS / Siliconrus",
+      "source_kind": "creator_interview",
+      "attribution_level": "authoritative_context",
+      "evidence": "Руководитель аналитики поиска Яндекса Алексей Тихонов рассказывает о разработке и демонстрирует примеры поисковых запросов, остановок транспорта, числительных и новостных материалов.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "interfax_2016_news",
+      "url": "https://www.interfax.ru/russia/501482",
+      "title": "Яндекс подружил Автопоэта с Яндекс.Новостями",
+      "published_at": "2016-04-01",
+      "publisher": "Интерфакс",
+      "source_kind": "company_press_release_republication",
+      "attribution_level": "authoritative_context",
+      "evidence": "Публикация со ссылкой на сообщение компании описывает генерацию из заголовков Яндекс.Новостей и общий принцип работы Автопоэта.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "newsru_2016_news",
+      "url": "https://www.newsru.com/hitech/01Apr2016/yandex.html",
+      "title": "Яндекс научил Автопоэта составлять стихи из новостных заголовков",
+      "published_at": "2016-04-01",
+      "publisher": "NEWSru.com",
+      "source_kind": "press_release_republication",
+      "attribution_level": "authoritative_context",
+      "evidence": "Публикация сообщает о нескольких десятках стихотворений, созданных из 10 миллионов заголовков Яндекс.Новостей.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "moyby_2013_launch",
+      "url": "https://moyby.com/news/120610/",
+      "title": "Робот «Яндекса» научился писать стихи",
+      "published_at": "2013-12-06",
+      "publisher": "Мой BY",
+      "source_kind": "launch_announcement_republication",
+      "attribution_level": "authoritative_context",
+      "evidence": "Перепечатка сообщения официального блога Яндекса с примерами четверостишия и хокку.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "meduza_2015_voice",
+      "url": "https://meduza.io/shapito/2015/12/18/avtopoet-yandeksa-nauchilsya-chitat-svoi-stihi",
+      "title": "Автопоэт Яндекса научился читать свои стихи",
+      "published_at": "2015-12-18",
+      "publisher": "Meduza",
+      "source_kind": "press_release_republication",
+      "attribution_level": "authoritative_context",
+      "evidence": "Публикация ссылается на блог Яндекса и описывает тексты Автопоэта из случайных поисковых запросов.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "nplus1_2015_voice",
+      "url": "https://nplus1.ru/news/2015/12/19/metal-voice",
+      "title": "Яндекс научил робота-поэта читать свои стихи вслух",
+      "published_at": "2015-12-19",
+      "publisher": "N+1",
+      "source_kind": "press_release_republication",
+      "attribution_level": "authoritative_context",
+      "evidence": "Публикация сообщает, что Яндекс.Автопоэт создаёт стихотворения из поисковых запросов и получил озвучивание SpeechKit.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "4pda_2022_android_client",
+      "url": "https://4pda.to/forum/index.php?showtopic=1042940",
+      "title": "Автопоэт — приложение для чтения стихов из поисковых запросов",
+      "published_at": "2022-02-18",
+      "publisher": "4PDA",
+      "source_kind": "third_party_client_reference",
+      "attribution_level": "contextual",
+      "evidence": "Карточка Android-приложения указывает домашнюю страницу yandex.ru/autopoet/limerik/19; это не является независимым подтверждением авторства конкретного стихотворения.",
+      "rights_status": "not_assessed"
+    },
+    {
+      "id": "omsk_2017_autopoet_example",
+      "url": "https://files.omsu.ru/science/materialy-konferentsiy/2017/%D0%9E%D0%BC%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BD%D0%B0%D1%83%D1%87%D0%BD%D1%8B%D0%B5%20%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F.compressed.pdf",
+      "title": "«Яндекс. Рефераты»: поэтика абсурда",
+      "published_at": "2017-12-29",
+      "publisher": "Омский государственный университет им. Ф.М. Достоевского",
+      "author": "С. А. Демченков",
+      "source_kind": "academic_publication_with_direct_autopoet_example",
+      "attribution_level": "explicit",
+      "evidence": "На стр. 22 автор прямо описывает Яндекс.Автопоэт как генератор стихотворений из поисковых запросов, приводит пятистрочный лимерик и указывает исходный URL yandex.ru/autopoet/limerik/8.",
+      "rights_status": "not_assessed",
+      "fetchable": false,
+      "capture_note": "PDF is retained as a manually reviewed citation; the standard-library HTML fetcher does not parse PDF binaries."
+    }
+  ]
+}
