@@ -8,7 +8,7 @@
 
 В 2015 году к проекту добавили чтение вслух через SpeechKit. В 2016 году Яндекс расширил входные данные: Автопоэт генерировал произведения из заголовков Яндекс.Новостей. Интерфакс и NEWSru сообщали о загрузке примерно десяти миллионов заголовков и нескольких десятках результатов. В интервью Алексей Тихонов описывал эксперименты с названиями остановок, числительными, английскими поисковыми запросами и литературными формами.
 
-В 2020 году «Канада Как Надо» опубликовала примеры из Автопоэта со ссылкой на старый сервис. В текущем архиве файл 102 совпадает с началом одного блока этой публикации, но не с полным опубликованным блоком.
+В 2017 году научный сборник ОмГУ опубликовал статью С. А. Демченкова с прямо атрибутированным пятистрочным лимериком Автопоэта и ссылкой на исходный результат `/autopoet/limerik/8`. В 2020 году «Канада Как Надо» опубликовала примеры из Автопоэта со ссылкой на старый сервис. В текущем архиве файл 102 совпадает с началом одного блока этой публикации, но не с полным опубликованным блоком.
 
 ## Воспроизводимая проверка
 
@@ -20,8 +20,9 @@
 
 ## Текущие результаты
 
-- 100 historical text files preserved: 4 confirmed external, 96 remaining candidates.
+- 101 text records preserved: 5 confirmed external (4 Afisha matches + 1 academic-source example) and 96 remaining legacy candidates.
 - 4 full external ordered matches in Afisha (old files 139, 161, 170 and 190).
+- 1 additional five-line query limerick explicitly attributed in an Omsk State University conference paper (2017), with the original Yandex Autopoet result URL cited by the paper.
 - 1 partial match in Kanada Kak Nado (old file 102).
 - 1 excluded editorial text (old file 120).
 - 4 duplicate records among the 100 candidate files.

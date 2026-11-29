@@ -111,6 +111,18 @@
       "attribution_level": "contextual",
       "evidence": "Карточка Android-приложения указывает домашнюю страницу yandex.ru/autopoet/limerik/19; это не является независимым подтверждением авторства конкретного стихотворения.",
       "rights_status": "not_assessed"
+    },
+    {
+      "id": "omsk_2017_autopoet_example",
+      "url": "https://files.omsu.ru/science/materialy-konferentsiy/2017/Омские%20научные%20чтения.compressed.pdf",
+      "title": "«Яндекс. Рефераты»: поэтика абсурда",
+      "published_at": "2017-12-29",
+      "publisher": "Омский государственный университет им. Ф.М. Достоевского",
+      "author": "С. А. Демченков",
+      "source_kind": "academic_publication_with_direct_autopoet_example",
+      "attribution_level": "explicit",
+      "evidence": "На стр. 22 автор прямо описывает Яндекс.Автопоэт как генератор стихотворений из поисковых запросов, приводит пятистрочный лимерик и указывает исходный URL yandex.ru/autopoet/limerik/8.",
+      "rights_status": "not_assessed"
     }
   ]
 }
