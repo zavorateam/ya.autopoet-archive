@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+sources/snapshots/*
+!sources/snapshots/.gitkeep
+reports/*.json
