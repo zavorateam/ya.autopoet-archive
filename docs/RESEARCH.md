@@ -12,7 +12,7 @@
 
 ## Воспроизводимая проверка
 
-- Исходные 100 кандидатов были перенесены в corpus/legacy_candidates с повторным использованием оригинальных Git blob. Текст не переписывался.
+- Все 100 исторических текстов были сохранены с исходными Git blob. Четыре подтверждённых произведения перенесены в corpus/confirmed/afisha-2014; 96 остальных остаются в corpus/legacy_candidates. Текст не переписывался.
 - Сравнение нормализует Unicode NFKC, регистр, ё/е и пунктуацию. Оригинальные файлы не меняются.
 - SequenceMatcher ищет совпадающие блоки с сохранением порядка строк.
 - Результат сравнения не переводит запись автоматически в confirmed_external.
@@ -20,7 +20,7 @@
 
 ## Текущие результаты
 
-- 100 candidate files preserved.
+- 100 historical text files preserved: 4 confirmed external, 96 remaining candidates.
 - 4 full external ordered matches in Afisha (old files 139, 161, 170 and 190).
 - 1 partial match in Kanada Kak Nado (old file 102).
 - 1 excluded editorial text (old file 120).
