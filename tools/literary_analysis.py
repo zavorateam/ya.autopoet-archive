@@ -8,7 +8,7 @@ import re
 import sys
 import tempfile
 import unicodedata
-from collections.abc import Callable, Sequence
+from collections.abc import Sequence
 from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 from typing import Any, Protocol
@@ -202,7 +202,10 @@ def score_line_against_foot(pattern: str, foot: str) -> tuple[float, int, int]:
     best_score = 0.0
     best_known = 0
     best_feet = 0
-    for pickup in range(min(3, len(foot))):
+    # Do not shift the foot phase automatically: an arbitrary one-syllable
+    # pickup makes iamb and trochee indistinguishable. Initial anacrusis is left
+    # for manual review rather than silently changing the metre candidate.
+    for pickup in (0,):
         positions = [
             (index, char)
             for index, char in enumerate(pattern[pickup:], start=pickup)
@@ -330,7 +333,7 @@ def _phonetic_tail(word: str, stress_syllable: int) -> str | None:
             continue
 
         consonant = CONSONANTS[char]
-        if special_ogo and char == "г" and index + 1 == len(word) - 2:
+        if special_ogo and char == "г" and index == len(word) - 2:
             consonant = "v"
 
         next_char = word[index + 1] if index + 1 < len(word) else ""
@@ -348,11 +351,12 @@ def _phonetic_tail(word: str, stress_syllable: int) -> str | None:
 
     # Final devoicing is a high-value, well-established Russian phonological
     # process. Assimilation inside complex clusters is intentionally not guessed.
-    for index in range(len(phonemes) - 1, stress_phoneme_index - 1, -1):
-        phoneme = phonemes[index]
-        if phoneme in VOICELESS_FINAL:
-            phonemes[index] = VOICELESS_FINAL[phoneme]
-        break
+    final_index = len(phonemes) - 1
+    final_phoneme = phonemes[final_index]
+    soft_suffix = "ʲ" if final_phoneme.endswith("ʲ") else ""
+    final_base = final_phoneme[:-1] if soft_suffix else final_phoneme
+    if final_base in VOICELESS_FINAL:
+        phonemes[final_index] = f"{VOICELESS_FINAL[final_base]}{soft_suffix}"
 
     tail = phonemes[stress_phoneme_index:]
     return ".".join(tail) if tail else None
