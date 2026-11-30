@@ -21,6 +21,8 @@ ACUTE = "\u0301"
 ANALYSIS_VERSION = "1.1.0"
 DEFAULT_RUACCENT_VERSION = "1.6.0"
 DEFAULT_RUACCENT_MODEL = "turbo3.1"
+RUACCENT_MODEL_REPOSITORY = "ruaccent/accentuator"
+RUACCENT_MODEL_REVISION = "b78ae5ea1e62beaf138bed1865cd8c3b0b5ca855"
 
 METER_FEET: dict[str, str] = {
     "ямб": "01",
@@ -426,7 +428,7 @@ def rhyme_analysis(accented_lines: Sequence[str]) -> dict[str, Any]:
         )
     else:
         scheme = "".join(pattern)
-        rhyme_type = "exact_phonetic_end_rhyme"
+        rhyme_type = "identical_rule_based_key"
         status = "machine_candidate"
     return {
         "rhyme_key_by_line": keys,
