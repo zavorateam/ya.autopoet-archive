@@ -28,7 +28,7 @@ class LiteraryAnalysisTests(unittest.TestCase):
         )
 
     def test_ruaccent_marker_becomes_syllable_index(self) -> None:
-        self.assertEqual(parse_stressed_word("двер+и"), ("двери", 1, 2))
+        self.assertEqual(parse_stressed_word("дв+ери"), ("двёри", 0, 2))
         self.assertEqual(parse_stressed_word("берёза"), ("берёза", 1, 3))
 
     def test_function_word_is_unstressed_only_for_monosyllables(self) -> None:
@@ -38,17 +38,17 @@ class LiteraryAnalysisTests(unittest.TestCase):
 
     def test_line_pattern_keeps_function_word_and_marks_content_stress(self) -> None:
         pattern, known, total = line_stress_pattern(
-            "на двер+и вис+ит зам+ок"
+            "на дв+ери вис+ит зам+ок"
         )
-        self.assertEqual(pattern, "0010101")
+        self.assertEqual(pattern, "0100101")
         self.assertEqual(known, 7)
         self.assertEqual(total, 7)
 
     def test_iamb_candidate_is_detected_from_repeated_lines(self) -> None:
         result = infer_meter(["0101010101"] * 4)
         self.assertEqual(result["meter_candidate"], "ямб")
-        self.assertEqual(result["meter_analysis_status"], "machine_candidate")
-        self.assertGreaterEqual(result["meter_candidate_confidence"], 0.74)
+        self.assertEqual(result["meter_candidate_status"], "machine_candidate")
+        self.assertGreaterEqual(result["meter_candidate_score"], 0.74)
 
     def test_trochee_candidate_is_detected_from_repeated_lines(self) -> None:
         result = infer_meter(["1010101010"] * 4)
