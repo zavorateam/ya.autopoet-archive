@@ -82,7 +82,11 @@ CSV_COLUMNS = (
     "rhyme_candidate_status",
     "rhyme_key_by_line",
     "rhyme_cadence_by_line",
+    "rhyme_known_endings",
+    "rhyme_candidate_pairs",
     "analysis_engine",
+    "analysis_version",
+    "analysis_timestamp",
     "analysis_warnings",
     "source_ids",
     "source_urls",
@@ -509,10 +513,15 @@ def load_jsonl(path: Path) -> list[dict[str, Any]]:
     return rows
 
 
-def validate_rows(rows: Sequence[dict[str, Any]]) -> list[str]:
+def validate_rows(
+    rows: Sequence[dict[str, Any]],
+    root: Path | None = None,
+) -> list[str]:
     errors: list[str] = []
     identifiers: set[str] = set()
     content_hashes: dict[str, str] = {}
+    repository_root = (root or Path.cwd()).resolve()
+
     for index, row in enumerate(rows, 1):
         record_id = row.get("id")
         if not isinstance(record_id, str) or not record_id:
@@ -546,6 +555,29 @@ def validate_rows(rows: Sequence[dict[str, Any]]) -> list[str]:
                 errors.append(f"{record_id}: duplicate text content with {previous}")
             else:
                 content_hashes[digest] = str(record_id)
+
+            text_path = row.get("text_path")
+            if not isinstance(text_path, str) or not text_path:
+                errors.append(f"{record_id}: full-text record has no text_path")
+            else:
+                resolved_path = (repository_root / text_path).resolve()
+                try:
+                    resolved_path.relative_to(repository_root)
+                except ValueError:
+                    errors.append(f"{record_id}: text_path escapes the repository: {text_path}")
+                else:
+                    if not resolved_path.is_file():
+                        errors.append(f"{record_id}: text file does not exist: {text_path}")
+                    else:
+                        try:
+                            stored_text = resolved_path.read_text(encoding="utf-8")
+                        except (OSError, UnicodeError) as exc:
+                            errors.append(f"{record_id}: cannot read {text_path}: {exc}")
+                        else:
+                            if stored_text != text:
+                                errors.append(
+                                    f"{record_id}: embedded text differs from {text_path}"
+                                )
         else:
             errors.append(f"{record_id}: text must be a non-empty string or null")
 
@@ -576,6 +608,21 @@ def validate_rows(rows: Sequence[dict[str, Any]]) -> list[str]:
     return errors
 
 
+def csv_record_value(row: dict[str, Any], key: str) -> str:
+    if key == "source_page":
+        value = row.get("source_page")
+        if value is None:
+            value = (row.get("source_archive") or {}).get("printed_page")
+        return csv_value(value)
+    if key == "source_block":
+        value = row.get("source_block")
+        if value is None:
+            value = (row.get("source_archive") or {}).get("block")
+        return csv_value(value)
+    return csv_value(row.get(key))
+
+
+
 def csv_value(value: Any) -> str:
     if value is None:
         return ""
@@ -593,16 +640,7 @@ def export_csv(rows: Sequence[dict[str, Any]], output: Path) -> None:
         writer.writeheader()
         for row in rows:
             writer.writerow(
-                {
-                    key: csv_value(
-                        row.get(key)
-                        if key not in {"source_page", "source_block"}
-                        else row.get(key, row.get("source_archive", {}).get(
-                            "printed_page" if key == "source_page" else "block"
-                        ))
-                    )
-                    for key in CSV_COLUMNS
-                }
+                {key: csv_record_value(row, key) for key in CSV_COLUMNS}
             )
 
 
@@ -611,11 +649,19 @@ def validate_csv(rows: Sequence[dict[str, Any]], csv_path: Path) -> list[str]:
     if not csv_path.is_file():
         return [f"CSV file not found: {csv_path}"]
     with csv_path.open(encoding="utf-8", newline="") as handle:
-        csv_rows = list(csv.DictReader(handle))
-    ids = [row.get("id", "") for row in csv_rows]
-    expected = [str(row.get("id", "")) for row in rows]
-    if ids != expected:
-        errors.append("CSV row IDs/order do not match JSONL")
+        reader = csv.DictReader(handle)
+        if reader.fieldnames != list(CSV_COLUMNS):
+            return ["CSV header does not match the canonical export columns"]
+        csv_rows = list(reader)
+    if len(csv_rows) != len(rows):
+        errors.append(
+            f"CSV record count differs from JSONL (csv={len(csv_rows)}, jsonl={len(rows)})"
+        )
+    for index, (csv_row, json_row) in enumerate(zip(csv_rows, rows), 1):
+        for key in CSV_COLUMNS:
+            if csv_row.get(key, "") != csv_record_value(json_row, key):
+                errors.append(f"CSV row {index}: field {key!r} differs from JSONL")
+                break
     return errors
 
 
