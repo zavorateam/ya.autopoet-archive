@@ -66,7 +66,7 @@ CSV_COLUMNS = (
     "meter",
     "meter_analysis_status",
     "meter_candidate",
-    "meter_candidate_confidence",
+    "meter_candidate_score",
     "meter_candidates",
     "stress_marked_text",
     "stress_pattern_by_line",
@@ -238,9 +238,9 @@ def infer_meter(patterns: Sequence[str]) -> dict[str, Any]:
     if len(usable) < 3:
         return {
             "meter_candidate": None,
-            "meter_candidate_confidence": None,
+            "meter_candidate_score": None,
             "meter_candidates": [],
-            "meter_analysis_status": "insufficient_stress_data",
+            "meter_candidate_status": "insufficient_stress_data",
         }
 
     candidates: list[dict[str, Any]] = []
@@ -283,16 +283,16 @@ def infer_meter(patterns: Sequence[str]) -> dict[str, Any]:
         if top["score"] >= 0.74 and margin >= 0.07 and top["analysed_lines"] >= 3:
             status = "machine_candidate"
             selected = top["meter"]
-            confidence = round(top["score"] * top["line_consistency"], 4)
+            fit_score = round(top["score"] * top["line_consistency"], 4)
         else:
             status = "ambiguous"
             selected = None
-            confidence = None
+            fit_score = None
     return {
         "meter_candidate": selected,
-        "meter_candidate_confidence": confidence,
+        "meter_candidate_score": fit_score,
         "meter_candidates": candidates,
-        "meter_analysis_status": status,
+        "meter_candidate_status": status,
     }
 
 
@@ -430,7 +430,7 @@ def rhyme_analysis(accented_lines: Sequence[str]) -> dict[str, Any]:
         "rhyme_cadence_by_line": cadences,
         "rhyme_scheme_candidate": scheme,
         "rhyme_type_candidate": rhyme_type,
-        "rhyme_analysis_status": status,
+        "rhyme_candidate_status": status,
         "rhyme_known_endings": known_endings,
         "rhyme_candidate_pairs": len(repeated),
     }
@@ -447,8 +447,8 @@ def analyse_record(
     if not isinstance(text, str) or not text.strip():
         annotated["analysis_warnings"] = ["No full text available; literary analysis skipped."]
         annotated["analysis_engine"] = engine
-        annotated["meter_analysis_status"] = "no_full_text"
-        annotated["rhyme_analysis_status"] = "no_full_text"
+        annotated["meter_candidate_status"] = "no_full_text"
+        annotated["rhyme_candidate_status"] = "no_full_text"
         return annotated
 
     accented_text = accentizer.process_all(text)
@@ -477,8 +477,9 @@ def analyse_record(
     existing_notes = str(record.get("literary_annotation_note") or "").strip()
     candidate_note = (
         "Machine-generated stress, metre and rhyme candidates. "
-        "RUAccent stress predictions are not a human prosodic annotation; "
-        "the in-project G2P is a conservative rhyme heuristic and can miss "
+        "RUAccent does not expose a calibrated per-word confidence score. "
+        "meter_candidate_score is a pattern-fit score, not a probability. "
+        "The in-project G2P is a conservative rhyme heuristic and can miss "
         "assimilation, reductions, lexical exceptions and alternative readings."
     )
     annotated["literary_annotation_note"] = (
@@ -560,12 +561,12 @@ def validate_rows(rows: Sequence[dict[str, Any]]) -> list[str]:
         }:
             errors.append(f"{record_id}: rhyme value lacks an explicit annotation status")
         if row.get("meter_candidate") is not None:
-            if row.get("meter_candidate_confidence") is None:
-                errors.append(f"{record_id}: meter candidate needs a confidence score")
-            if row.get("meter_analysis_status") != "machine_candidate":
+            if row.get("meter_candidate_score") is None:
+                errors.append(f"{record_id}: meter candidate needs a fit score")
+            if row.get("meter_candidate_status") != "machine_candidate":
                 errors.append(f"{record_id}: machine meter candidate status is inconsistent")
         if row.get("rhyme_scheme_candidate") is not None:
-            if row.get("rhyme_analysis_status") != "machine_candidate":
+            if row.get("rhyme_candidate_status") != "machine_candidate":
                 errors.append(f"{record_id}: machine rhyme candidate status is inconsistent")
     return errors
 
