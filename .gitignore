@@ -6,3 +6,8 @@ __pycache__/
 sources/snapshots/*
 !sources/snapshots/.gitkeep
 reports/*.json
+
+# Reproducible CI outputs and downloaded models
+/build/
+.cache/
+*.egg-info/
