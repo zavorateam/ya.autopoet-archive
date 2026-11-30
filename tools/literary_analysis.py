@@ -9,9 +9,10 @@ import sys
 import tempfile
 import unicodedata
 from collections.abc import Sequence
+from importlib import import_module
 from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
-from typing import Any, Protocol
+from typing import Any, Protocol, cast
 
 VOWELS = frozenset("аеёиоуыэюя")
 WORD_PATTERN = re.compile(r"[^\W_+]+(?:[-][^\W_+]+)*", re.UNICODE)
@@ -629,8 +630,9 @@ def write_jsonl(rows: Sequence[dict[str, Any]], output: Path) -> None:
 
 def create_accentizer(model_name: str, model_cache: Path) -> tuple[Accentizer, dict[str, str]]:
     try:
-        from ruaccent import RUAccent
-    except ImportError as exc:
+        ruaccent_module = import_module("ruaccent")
+        accentizer_type = cast(Any, getattr(ruaccent_module, "RUAccent"))
+    except (ImportError, AttributeError) as exc:
         raise RuntimeError(
             "RUAccent is not installed. Install the pinned literary extra: "
             "python -m pip install -e '.[literary]'"
@@ -643,7 +645,7 @@ def create_accentizer(model_name: str, model_cache: Path) -> tuple[Accentizer, d
         raise RuntimeError(
             f"Expected ruaccent=={DEFAULT_RUACCENT_VERSION}, found {engine_version}"
         )
-    accentizer = RUAccent()
+    accentizer = accentizer_type()
     model_cache.mkdir(parents=True, exist_ok=True)
     accentizer.load(
         omograph_model_size=model_name,
@@ -652,7 +654,7 @@ def create_accentizer(model_name: str, model_cache: Path) -> tuple[Accentizer, d
         workdir=str(model_cache),
         tiny_mode=False,
     )
-    return accentizer, {
+    return cast(Accentizer, accentizer), {
         "name": "RUAccent",
         "version": engine_version,
         "model": model_name,
@@ -715,8 +717,8 @@ def command_analyze(args: argparse.Namespace) -> int:
     meter_counts: dict[str, int] = {}
     rhyme_counts: dict[str, int] = {}
     for row in analysed:
-        meter_status = str(row.get("meter_analysis_status", "not_run"))
-        rhyme_status = str(row.get("rhyme_analysis_status", "not_run"))
+        meter_status = str(row.get("meter_candidate_status", "not_run"))
+        rhyme_status = str(row.get("rhyme_candidate_status", "not_run"))
         meter_counts[meter_status] = meter_counts.get(meter_status, 0) + 1
         rhyme_counts[rhyme_status] = rhyme_counts.get(rhyme_status, 0) + 1
     print(f"Analysed records: {len(analysed)}")
