@@ -28,7 +28,7 @@ class LiteraryAnalysisTests(unittest.TestCase):
         )
 
     def test_ruaccent_marker_becomes_syllable_index(self) -> None:
-        self.assertEqual(parse_stressed_word("дв+ери"), ("двёри", 0, 2))
+        self.assertEqual(parse_stressed_word("дв+ери"), ("двери", 0, 2))
         self.assertEqual(parse_stressed_word("берёза"), ("берёза", 1, 3))
 
     def test_function_word_is_unstressed_only_for_monosyllables(self) -> None:
