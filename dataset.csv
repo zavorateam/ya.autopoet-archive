@@ -1,4 +1,4 @@
-"id","text","text_path","provenance_status","content_kind","form","form_analysis_status","line_count","word_count","syllable_count_by_line","line_end_words","meter","meter_analysis_status","rhyme_scheme","rhyme_type","rhyme_analysis_status","source_ids","source_records","source_page","source_block","transcription_status","uniqueness_status","rights_status","eligible_for_training","literary_annotation_note","notes"
+"id","text","text_path","provenance_status","content_kind","form","form_analysis_status","line_count","word_count","syllable_count_by_line","line_end_words","meter","meter_analysis_status","rhyme_scheme","rhyme_type","rhyme_analysis_status","source_ids","source_urls","source_records","source_page","source_block","rights_status","rights_evidence","eligible_for_training","literary_annotation_note","notes"
 "legacy-0001","пингвины из мадагаскара
 знак пешеходный переход
 игрушки для детей гитара
@@ -13,7 +13,7 @@
 а вы могли бы маяковский
 открытки с именем борис
 как приготовить вкусный рис
-","corpus/legacy_candidates/0001.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""мадагаскара"",""переход"",""гитара"",""штрихкод"",""вечеринки"",""картинки"",""слов"",""крылов"",""дубровский"",""мужчин"",""магазин"",""маяковский"",""борис"",""рис""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0001.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""мадагаскара"",""переход"",""гитара"",""штрихкод"",""вечеринки"",""картинки"",""слов"",""крылов"",""дубровский"",""мужчин"",""магазин"",""маяковский"",""борис"",""рис""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0002","погода в доме минусовка
 когда весам рожать детей
 хоккейная экипировка
@@ -28,7 +28,7 @@
 она по–русски плохо знала
 фильм джеки чана робин гуд
 что делать если звёзды лгут
-","corpus/legacy_candidates/0002.txt","partial_match","search_query_sequence","search_query_sequence","descriptive","14","58","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""минусовка"",""детей"",""экипировка"",""детей"",""пенка"",""шоушенка"",""ран"",""экран"",""одеяло"",""косяк"",""сяк"",""знала"",""гуд"",""лгут""]","","not_assessed","","","not_assessed","[""kanada_2020_autopoet""]","[{""id"":""kanada_2020_autopoet"",""title"":""Автопоэт"",""url"":""https://kanadakaknado.com/avtopoet/"",""publisher"":""Канада Как Надо"",""publication_date"":""2020-02-25"",""source_kind"":""explicitly_attributed_republication"",""attribution_level"":""explicit_context"",""rights_status"":""not_assessed""}]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Matches the first 14 lines of a longer attributed block; not full-work confirmation."
+","corpus/legacy_candidates/0002.txt","partial_match","search_query_sequence","search_query_sequence","descriptive","14","58","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""минусовка"",""детей"",""экипировка"",""детей"",""пенка"",""шоушенка"",""ран"",""экран"",""одеяло"",""косяк"",""сяк"",""знала"",""гуд"",""лгут""]","","not_assessed","","","not_assessed","[""kanada_2020_autopoet""]","{""kanada_2020_autopoet"":""https://kanadakaknado.com/avtopoet/""}","[{""id"":""kanada_2020_autopoet"",""title"":""Автопоэт"",""url"":""https://kanadakaknado.com/avtopoet/"",""publisher"":""Канада Как Надо"",""publication_date"":""2020-02-25"",""source_kind"":""explicitly_attributed_republication"",""attribution_level"":""explicit_context"",""rights_status"":""not_assessed""}]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Matches the first 14 lines of a longer attributed block; not full-work confirmation."
 "legacy-0003","компьютерные магазины
 животное как объяснить
 чертеж ножа для гильотины
@@ -43,7 +43,7 @@
 опалубка для кладки сводов
 что означает паракорд
 лион париж аэропорт
-","corpus/legacy_candidates/0003.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","42","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""магазины"",""объяснить"",""гильотины"",""купить"",""цитаты"",""банкоматы"",""бета-каротин"",""сахалин"",""отходов"",""армагеддон"",""газобетон"",""сводов"",""паракорд"",""аэропорт""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0003.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","42","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""магазины"",""объяснить"",""гильотины"",""купить"",""цитаты"",""банкоматы"",""бета-каротин"",""сахалин"",""отходов"",""армагеддон"",""газобетон"",""сводов"",""паракорд"",""аэропорт""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0004","генезис деревенской прозы
 гластонберийский зодиак
 цветы похожие на розы
@@ -58,7 +58,7 @@
 устройство кировской болгарки
 скачать бесплатно друг вокруг
 синхронизация в фейсбук
-","corpus/legacy_candidates/0004.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""прозы"",""зодиак"",""розы"",""коньяк"",""вампира"",""земфира"",""стен"",""мосрентген"",""подарки"",""альбом"",""пьём"",""болгарки"",""вокруг"",""фейсбук""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0004.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""прозы"",""зодиак"",""розы"",""коньяк"",""вампира"",""земфира"",""стен"",""мосрентген"",""подарки"",""альбом"",""пьём"",""болгарки"",""вокруг"",""фейсбук""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0005","урок лезгинки от мурада
 деепричастный оборот
 царей и царств земных отрада
@@ -73,7 +73,7 @@
 антоним к слову благородство
 сушильный шкаф и автомат
 мисфитс все серии подряд
-","corpus/legacy_candidates/0005.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""мурада"",""оборот"",""отрада"",""уход"",""альдостерона"",""циклона"",""костей"",""богатырей"",""производства"",""свинопас"",""заказ"",""благородство"",""автомат"",""подряд""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0005.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""мурада"",""оборот"",""отрада"",""уход"",""альдостерона"",""циклона"",""костей"",""богатырей"",""производства"",""свинопас"",""заказ"",""благородство"",""автомат"",""подряд""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0006","почему дорожает бензин
 как отправить посылку в берлин
 как прошить телефон
@@ -88,7 +88,7 @@
 тюменцы пилят лёд
 болезнь пошла на спад
 здесь будет город сад
-","corpus/legacy_candidates/0006.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,9,6,6,9,9,9,6,6,9,6,6,6,6]","[""бензин"",""берлин"",""телефон"",""канон"",""магазин"",""район"",""гипсокартон"",""год"",""турандот"",""сезон"",""год"",""лёд"",""спад"",""сад""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0006.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,9,6,6,9,9,9,6,6,9,6,6,6,6]","[""бензин"",""берлин"",""телефон"",""канон"",""магазин"",""район"",""гипсокартон"",""год"",""турандот"",""сезон"",""год"",""лёд"",""спад"",""сад""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0007","не сотвори себе кумира
 рисунки к сказке колобок
 стихотворение сапгира
@@ -103,7 +103,7 @@
 как заработать в интернете
 охотники на черепах
 как контролировать свой страх
-","corpus/legacy_candidates/0007.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,10,8,8,9,8,8,9,8,8]","[""кумира"",""колобок"",""сапгира"",""ног"",""охрана"",""фортепиано"",""мкад"",""подряд"",""цвете"",""скачать"",""выбирать"",""интернете"",""черепах"",""страх""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0007.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,10,8,8,9,8,8,9,8,8]","[""кумира"",""колобок"",""сапгира"",""ног"",""охрана"",""фортепиано"",""мкад"",""подряд"",""цвете"",""скачать"",""выбирать"",""интернете"",""черепах"",""страх""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0008","измерители разности фаз
 как проверить форсунки на ваз
 самокрутки табак
@@ -120,7 +120,7 @@
 бросок через бедро
 сайт магазинных распродаж
 добро добро добро
-","corpus/legacy_candidates/0008.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","51","[9,9,6,6,9,8,9,8,8,6,8,6,8,6,8,6]","[""фаз"",""ваз"",""табак"",""пятак"",""расшифровке"",""мечтать"",""микроволновке"",""читать"",""шар"",""год"",""автозагар"",""колгот"",""карандаш"",""бедро"",""распродаж"",""добро""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0008.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","51","[9,9,6,6,9,8,9,8,8,6,8,6,8,6,8,6]","[""фаз"",""ваз"",""табак"",""пятак"",""расшифровке"",""мечтать"",""микроволновке"",""читать"",""шар"",""год"",""автозагар"",""колгот"",""карандаш"",""бедро"",""распродаж"",""добро""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0009","самый преданный в мире пингвин
 в первомайском поздравят мужчин
 в запорожье прошел крестный ход
@@ -133,17 +133,17 @@
 дорогая любовь к скоростям
 два трамвая сошлись в лобовой
 потому он весёлый такой
-","corpus/legacy_candidates/0009.txt","candidate","search_query_sequence","search_query_sequence","descriptive","12","51","[9,9,9,9,9,9,9,9,9,9,9,9]","[""пингвин"",""мужчин"",""ход"",""живот"",""всерьёз"",""самоснос"",""понтон"",""омон"",""деньгам"",""скоростям"",""лобовой"",""такой""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0009.txt","candidate","search_query_sequence","search_query_sequence","descriptive","12","51","[9,9,9,9,9,9,9,9,9,9,9,9]","[""пингвин"",""мужчин"",""ход"",""живот"",""всерьёз"",""самоснос"",""понтон"",""омон"",""деньгам"",""скоростям"",""лобовой"",""такой""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0010","17 30 48
 140 10 01
 126 138
 140 3 501
-","corpus/legacy_candidates/0010.txt","candidate","search_query_sequence","search_query_sequence","descriptive","4","11","[0,0,0,0]","[""48"",""01"",""138"",""501""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0010.txt","candidate","search_query_sequence","search_query_sequence","descriptive","4","11","[0,0,0,0]","[""48"",""01"",""138"",""501""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0011","2 46 38 1
 116 14 20!
 15 14 21
 14 0 17
-","corpus/legacy_candidates/0011.txt","candidate","search_query_sequence","search_query_sequence","descriptive","4","13","[0,0,0,0]","[""1"",""20"",""21"",""17""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0011.txt","candidate","search_query_sequence","search_query_sequence","descriptive","4","13","[0,0,0,0]","[""1"",""20"",""21"",""17""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0012","14 126 14
 132 17 43.
 16 42… 511
@@ -152,7 +152,7 @@
 514 700 142
 612 349
 17 114 02
-","corpus/legacy_candidates/0012.txt","candidate","search_query_sequence","search_query_sequence","descriptive","8","22","[0,0,0,0,0,0,0,0]","[""14"",""43"",""511"",""83"",""39"",""142"",""349"",""02""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0012.txt","candidate","search_query_sequence","search_query_sequence","descriptive","8","22","[0,0,0,0,0,0,0,0]","[""14"",""43"",""511"",""83"",""39"",""142"",""349"",""02""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0013","синоним к слову актуальный
 как сделать в комнате вай фай
 казань автовокзал центральный
@@ -167,7 +167,7 @@
 естественный прирост в канаде
 большая грудь большая попа
 красивый фон для фотошопа
-","corpus/legacy_candidates/0013.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,9,9]","[""актуальный"",""фай"",""центральный"",""передавай"",""фраза"",""газа"",""пчёл"",""пол"",""маринаде"",""людей"",""лошадей"",""канаде"",""попа"",""фотошопа""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0013.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,9,9]","[""актуальный"",""фай"",""центральный"",""передавай"",""фраза"",""газа"",""пчёл"",""пол"",""маринаде"",""людей"",""лошадей"",""канаде"",""попа"",""фотошопа""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0014","2 15 42
 42 15
 37 08 5
@@ -176,7 +176,7 @@
 2 00 13
 37 08 5
 20 20 20!
-","corpus/legacy_candidates/0014.txt","candidate","search_query_sequence","search_query_sequence","descriptive","8","23","[0,0,0,0,0,0,0,0]","[""42"",""15"",""5"",""20"",""105"",""13"",""5"",""20""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0014.txt","candidate","search_query_sequence","search_query_sequence","descriptive","8","23","[0,0,0,0,0,0,0,0]","[""42"",""15"",""5"",""20"",""105"",""13"",""5"",""20""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0015","тест на характер человека
 что подарить на новый год
 синоним к слову картотека
@@ -191,7 +191,7 @@
 космюм джедая карнавальный
 картон асбестовый каон
 как затуманить задний фон
-","corpus/legacy_candidates/0015.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""человека"",""год"",""картотека"",""идет"",""собака"",""зодиака"",""капитал"",""централ"",""официальный"",""домой"",""паровой"",""карнавальный"",""каон"",""фон""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0015.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""человека"",""год"",""картотека"",""идет"",""собака"",""зодиака"",""капитал"",""централ"",""официальный"",""домой"",""паровой"",""карнавальный"",""каон"",""фон""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0016","как позвонить в сбербанк россии
 возьму в аренду самосвал
 лечение гипертонии
@@ -206,7 +206,7 @@
 цена на шубы в пятигорске
 лес пахнет дубом и сосной
 я просто должен быть с тобой
-","corpus/legacy_candidates/0016.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","53","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""россии"",""самосвал"",""гипертонии"",""генерал"",""интернета"",""газета"",""небес"",""мерседес"",""североморске"",""реапод"",""идёт"",""пятигорске"",""сосной"",""тобой""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0016.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","53","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""россии"",""самосвал"",""гипертонии"",""генерал"",""интернета"",""газета"",""небес"",""мерседес"",""североморске"",""реапод"",""идёт"",""пятигорске"",""сосной"",""тобой""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0018","купить хрустальные бокалы
 смотреть прямой эфир дисней
 цена на пиломатериалы
@@ -221,7 +221,7 @@
 марс в скорпионе у мужчины
 вязание крючок жилет
 перегружается планшет
-","corpus/legacy_candidates/0018.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,10,8,9,9,8,8,9,8,8,9,8,8]","[""бокалы"",""дисней"",""пиломатериалы"",""детей"",""жозефина"",""дельфина"",""распредвал"",""предавал"",""картины"",""скачать"",""кровать"",""мужчины"",""жилет"",""планшет""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0018.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,10,8,9,9,8,8,9,8,8,9,8,8]","[""бокалы"",""дисней"",""пиломатериалы"",""детей"",""жозефина"",""дельфина"",""распредвал"",""предавал"",""картины"",""скачать"",""кровать"",""мужчины"",""жилет"",""планшет""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0019","падение метеорита
 погода в чехии январь
 официальный сайт зенита
@@ -236,7 +236,7 @@
 норвежская лесная кошка
 игра макдоналдьс хеппи мил
 скажи мне сын что ты курил
-","corpus/legacy_candidates/0019.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""метеорита"",""январь"",""зенита"",""онлайн-словарь"",""льняное"",""такое"",""портал"",""сериал"",""немножко"",""блок"",""ног"",""кошка"",""мил"",""курил""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0019.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""метеорита"",""январь"",""зенита"",""онлайн-словарь"",""льняное"",""такое"",""портал"",""сериал"",""немножко"",""блок"",""ног"",""кошка"",""мил"",""курил""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0021","дон камизи перевод
 что такое промокод
 как потеет бегемот
@@ -253,7 +253,7 @@
 медальки мисс обояние
 убийство в городе фрязино
 кружок народного творчества
-","corpus/legacy_candidates/0021.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","50","[7,7,7,7,4,4,4,4,8,8,8,8,9,9,9,9]","[""перевод"",""промокод"",""бегемот"",""идиот"",""любить"",""купить"",""пить"",""простить"",""приват"",""отряд"",""звездопад"",""ад"",""регистрации"",""обояние"",""фрязино"",""творчества""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0021.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","50","[7,7,7,7,4,4,4,4,8,8,8,8,9,9,9,9]","[""перевод"",""промокод"",""бегемот"",""идиот"",""любить"",""купить"",""пить"",""простить"",""приват"",""отряд"",""звездопад"",""ад"",""регистрации"",""обояние"",""фрязино"",""творчества""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0022","рецепт рассыпчатого риса
 купить стеклянные шары
 я так хотела быть актрисой
@@ -268,7 +268,7 @@
 как ставить мат двумя слонами
 сердцебиение в покое
 герундий что это такое
-","corpus/legacy_candidates/0022.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,9,9]","[""риса"",""шары"",""актрисой"",""дары"",""куратор"",""оператор"",""лезть"",""есть"",""штанами"",""стих"",""двоих"",""слонами"",""покое"",""такое""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0022.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,9,9]","[""риса"",""шары"",""актрисой"",""дары"",""куратор"",""оператор"",""лезть"",""есть"",""штанами"",""стих"",""двоих"",""слонами"",""покое"",""такое""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0023","как расприватить дверь для друга
 кондитерская шантэклер
 серебряная нить калуга
@@ -283,7 +283,7 @@
 изделия из марципана
 онлайн заявка на кредит
 когда твоя газель скрипит
-","corpus/legacy_candidates/0023.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""друга"",""шантэклер"",""калуга"",""кемер"",""краснодаре"",""самаре"",""нет"",""сумамед"",""царукяна"",""мужчин"",""хондроитин"",""марципана"",""кредит"",""скрипит""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0023.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""друга"",""шантэклер"",""калуга"",""кемер"",""краснодаре"",""самаре"",""нет"",""сумамед"",""царукяна"",""мужчин"",""хондроитин"",""марципана"",""кредит"",""скрипит""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0024","какого мая на работу
 смотреть онлайн чм хоккей
 кончита вурст без грима фото
@@ -300,7 +300,7 @@
 доска позора сыктывкар
 завод резиновых изделий
 нуар
-","corpus/legacy_candidates/0024.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","53","[9,6,9,8,9,9,8,8,9,9,8,8,9,8,9,2]","[""работу"",""хоккей"",""фото"",""хромакей"",""июня"",""шампуня"",""взасос"",""робот-пылесос"",""газа"",""овощебаза"",""как"",""пастернак"",""теплообменник"",""сыктывкар"",""изделий"",""нуар""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0024.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","53","[9,6,9,8,9,9,8,8,9,9,8,8,9,8,9,2]","[""работу"",""хоккей"",""фото"",""хромакей"",""июня"",""шампуня"",""взасос"",""робот-пылесос"",""газа"",""овощебаза"",""как"",""пастернак"",""теплообменник"",""сыктывкар"",""изделий"",""нуар""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0025","Аккорды песни «Чё те надо»
 Ходить в музеи под дождём
 Россия первый тайм Канада
@@ -318,7 +318,7 @@
 
 Кто чемпион кто проиграл
 Канада — нас. Канада, Карл!
-","corpus/legacy_candidates/0025.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","59","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""надо"",""дождём"",""канада"",""идём"",""билеты"",""лето"",""рим"",""горим"",""бенджамина"",""пыльце"",""кольце"",""полина"",""проиграл"",""карл""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0025.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","59","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""надо"",""дождём"",""канада"",""идём"",""билеты"",""лето"",""рим"",""горим"",""бенджамина"",""пыльце"",""кольце"",""полина"",""проиграл"",""карл""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0026","рождественские песни ноты
 микстура клинобутерол
 план воспитательной работы
@@ -333,7 +333,7 @@
 во что обходится наследство
 постельное белье жаккард
 погода в барселоне март
-","corpus/legacy_candidates/0026.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""ноты"",""клинобутерол"",""работы"",""стол"",""встрече"",""плечи"",""баланс"",""пасьянс"",""средства"",""ним"",""псевдоним"",""наследство"",""жаккард"",""март""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0026.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""ноты"",""клинобутерол"",""работы"",""стол"",""встрече"",""плечи"",""баланс"",""пасьянс"",""средства"",""ним"",""псевдоним"",""наследство"",""жаккард"",""март""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0027","как в рататуй зовут мышонка
 Я ярославль телеканал
 откуда номер телефона
@@ -348,7 +348,7 @@
 надстройка для убрать рекламу
 диплом про антиплагиат
 гранатовый браслет салат
-","corpus/legacy_candidates/0027.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""мышонка"",""телеканал"",""телефона"",""портал"",""телепрограмма"",""инстаграма"",""попугай"",""оксай"",""маму"",""лет"",""волганет"",""рекламу"",""антиплагиат"",""салат""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0027.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""мышонка"",""телеканал"",""телефона"",""портал"",""телепрограмма"",""инстаграма"",""попугай"",""оксай"",""маму"",""лет"",""волганет"",""рекламу"",""антиплагиат"",""салат""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0028","мяуканье кота для кошки
 давай поженимся певец
 что приготовить из картошки
@@ -363,7 +363,7 @@
 зато цветы дарить не надо
 ортопедический диван
 приколы с именем иван
-","corpus/legacy_candidates/0028.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""кошки"",""певец"",""картошки"",""череповец"",""тайтле"",""найтли"",""значков"",""индюков"",""торнадо"",""пчёл"",""орёл"",""надо"",""диван"",""иван""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0028.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""кошки"",""певец"",""картошки"",""череповец"",""тайтле"",""найтли"",""значков"",""индюков"",""торнадо"",""пчёл"",""орёл"",""надо"",""диван"",""иван""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0029","как посмотреть кино на сайте
 французский заливной пирог
 стихотворение прощайте
@@ -378,7 +378,7 @@
 перепрошивка телефона
 читать онлайн луиза хей
 толстеют ли от сухарей
-","corpus/legacy_candidates/0029.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""сайте"",""пирог"",""прощайте"",""блок"",""сапожки"",""кошки"",""бетон"",""айфон"",""бетона"",""ответ"",""вред"",""телефона"",""хей"",""сухарей""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0029.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""сайте"",""пирог"",""прощайте"",""блок"",""сапожки"",""кошки"",""бетон"",""айфон"",""бетона"",""ответ"",""вред"",""телефона"",""хей"",""сухарей""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0030","ремонт компьютеров кузьминки
 великий гэтсби саундтрек
 кинокомедии новинки
@@ -393,7 +393,7 @@
 отели южная корея
 орфоэпический словарь
 прогноз погоды на январь
-","corpus/legacy_candidates/0030.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","44","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""кузьминки"",""саундтрек"",""новинки"",""человек"",""схема"",""проблема"",""тобой"",""переводной"",""сельдерея"",""руд"",""институт"",""корея"",""словарь"",""январь""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0030.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","44","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""кузьминки"",""саундтрек"",""новинки"",""человек"",""схема"",""проблема"",""тобой"",""переводной"",""сельдерея"",""руд"",""институт"",""корея"",""словарь"",""январь""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0031","мелиорация земель
 колонковый снаряд
 смотреть онлайн эммануэль
@@ -414,7 +414,7 @@
 длина ремня для брюк
 панель приборов на уаз
 креветка лучший друг
-","corpus/legacy_candidates/0031.txt","candidate","search_query_sequence","search_query_sequence","descriptive","20","62","[8,6,8,6,8,6,8,6,8,6,8,6,8,6,8,6,8,6,8,6]","[""земель"",""снаряд"",""эммануэль"",""захват"",""делафон"",""друг"",""айфон"",""сундук"",""пауков"",""скин"",""рыбаков"",""арлекин"",""макияж"",""кардинал"",""пляж"",""карнавал"",""рассказ"",""брюк"",""уаз"",""друг""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0031.txt","candidate","search_query_sequence","search_query_sequence","descriptive","20","62","[8,6,8,6,8,6,8,6,8,6,8,6,8,6,8,6,8,6,8,6]","[""земель"",""снаряд"",""эммануэль"",""захват"",""делафон"",""друг"",""айфон"",""сундук"",""пауков"",""скин"",""рыбаков"",""арлекин"",""макияж"",""кардинал"",""пляж"",""карнавал"",""рассказ"",""брюк"",""уаз"",""друг""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0033","строение микроволновки
 восьмидесятые конец
 руководитель упаковки
@@ -429,7 +429,7 @@
 устройство электрорубанка
 наращивание ресниц
 заводчики породы шпиц
-","corpus/legacy_candidates/0033.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","38","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""микроволновки"",""конец"",""упаковки"",""череповец"",""средство"",""средства"",""стеклотекстолит"",""метеорит"",""сбербанка"",""ногой"",""уренгой"",""электрорубанка"",""ресниц"",""шпиц""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0033.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","38","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""микроволновки"",""конец"",""упаковки"",""череповец"",""средство"",""средства"",""стеклотекстолит"",""метеорит"",""сбербанка"",""ногой"",""уренгой"",""электрорубанка"",""ресниц"",""шпиц""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0034","материки и океаны
 от марьино до лужников
 читать любовные романы
@@ -444,7 +444,7 @@
 англосаксонская культура
 я вышел в ночь узнать понять
 купить подъемную кровать
-","corpus/legacy_candidates/0034.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""океаны"",""лужников"",""романы"",""слабаков"",""свинки"",""картинки"",""поэт"",""нет"",""дура"",""смешной"",""отбивной"",""культура"",""понять"",""кровать""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0034.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""океаны"",""лужников"",""романы"",""слабаков"",""свинки"",""картинки"",""поэт"",""нет"",""дура"",""смешной"",""отбивной"",""культура"",""понять"",""кровать""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0035","что значит он ушел налево
 математический цветок
 картинки замок королевы
@@ -459,7 +459,7 @@
 что значит вы ушли с маршрута
 тату эскизы рукава
 я не могу сдать на права
-","corpus/legacy_candidates/0035.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""налево"",""цветок"",""королевы"",""бычок"",""бали"",""горизонтали"",""дом"",""вдесятером"",""почему-то"",""скачать"",""настучать"",""маршрута"",""рукава"",""права""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0035.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""налево"",""цветок"",""королевы"",""бычок"",""бали"",""горизонтали"",""дом"",""вдесятером"",""почему-то"",""скачать"",""настучать"",""маршрута"",""рукава"",""права""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0036","как вырезать рисунок в фотошопе
 италия испания прогноз
 трубопроводы в западной европе
@@ -474,7 +474,7 @@
 нет шуйский не клянись но отвечай
 текст ничего на свете лучше нету
 как подключить компьютер к интернету
-","corpus/legacy_candidates/0036.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","64","[11,10,11,10,11,10,11,10,11,10,11,10,11,11]","[""фотошопе"",""прогноз"",""европе"",""вопрос"",""шри-ланке"",""журнал"",""анке"",""финал"",""кнопка"",""невзначай"",""коробка"",""отвечай"",""нету"",""интернету""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0036.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","64","[11,10,11,10,11,10,11,10,11,10,11,10,11,11]","[""фотошопе"",""прогноз"",""европе"",""вопрос"",""шри-ланке"",""журнал"",""анке"",""финал"",""кнопка"",""невзначай"",""коробка"",""отвечай"",""нету"",""интернету""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0037","специалист по расшифровке
 не запрещай себе мечтать
 картошка фри в микроволновке
@@ -489,7 +489,7 @@
 культура южного урала
 футбол болеть за гондурас
 как целоваться в первый раз
-","corpus/legacy_candidates/0037.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","43","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""расшифровке"",""мечтать"",""микроволновке"",""читать"",""анализатор"",""идентификатор"",""этикет"",""браслет"",""канала"",""ресниц"",""птиц"",""урала"",""гондурас"",""раз""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0037.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","43","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""расшифровке"",""мечтать"",""микроволновке"",""читать"",""анализатор"",""идентификатор"",""этикет"",""браслет"",""канала"",""ресниц"",""птиц"",""урала"",""гондурас"",""раз""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0038","на майские куда угодно
 любимый край люблю тебя
 качаем видео свободно
@@ -507,7 +507,7 @@
 привет атлет
 спартак балет
 простить измену или нет
-","corpus/legacy_candidates/0038.txt","candidate","search_query_sequence","search_query_sequence","descriptive","17","56","[9,8,9,8,9,9,8,8,9,8,9,8,9,9,4,4,8]","[""угодно"",""тебя"",""свободно"",""дождя"",""узоры"",""видеообзоры"",""опенбокс"",""детокс"",""налоги"",""майнкрафт"",""блоги"",""космонавт"",""рыбалку"",""халка"",""атлет"",""балет"",""нет""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0038.txt","candidate","search_query_sequence","search_query_sequence","descriptive","17","56","[9,8,9,8,9,9,8,8,9,8,9,8,9,9,4,4,8]","[""угодно"",""тебя"",""свободно"",""дождя"",""узоры"",""видеообзоры"",""опенбокс"",""детокс"",""налоги"",""майнкрафт"",""блоги"",""космонавт"",""рыбалку"",""халка"",""атлет"",""балет"",""нет""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0039","как правильно варить какао
 когда запустят мультиплекс
 автоэвакуатор цао
@@ -522,7 +522,7 @@
 биографические фильмы
 телепрограмма на спорт плюс
 за сколько дней проходит флюс
-","corpus/confirmed/afisha-2014/0039.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""какао"",""мультиплекс"",""цао"",""секс"",""тракте"",""вконтакте"",""электрорадиокомплект"",""проспект"",""диафильмы"",""глонасс"",""порнорассказ"",""фильмы"",""плюс"",""флюс""]","","not_assessed","","","not_assessed","[""afisha_2014_moscow""]","[{""id"":""afisha_2014_moscow"",""title"":""«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве"",""url"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/"",""publisher"":""Афиша Город"",""publication_date"":""2014-07-04"",""source_kind"":""editorial_primary_attribution"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Full ordered line match to the Afisha poem «Разборка на московском тракте». One ё/е equivalence: candidate has «чём», publication has «чем»."
+","corpus/confirmed/afisha-2014/0039.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""какао"",""мультиплекс"",""цао"",""секс"",""тракте"",""вконтакте"",""электрорадиокомплект"",""проспект"",""диафильмы"",""глонасс"",""порнорассказ"",""фильмы"",""плюс"",""флюс""]","","not_assessed","","","not_assessed","[""afisha_2014_moscow""]","{""afisha_2014_moscow"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/""}","[{""id"":""afisha_2014_moscow"",""title"":""«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве"",""url"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/"",""publisher"":""Афиша Город"",""publication_date"":""2014-07-04"",""source_kind"":""editorial_primary_attribution"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Full ordered line match to the Afisha poem «Разборка на московском тракте». One ё/е equivalence: candidate has «чём», publication has «чем»."
 "legacy-0040","все номинации на оскар
 онлайн игра про лошадей
 тест на беременность полоска
@@ -537,7 +537,7 @@
 салат для толстого ребенка
 селёдка танцы корабли
 что делать праздники прошли
-","corpus/legacy_candidates/0040.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","50","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""оскар"",""лошадей"",""полоска"",""людей"",""сушка"",""ушко"",""кинжал"",""ал"",""гребёнка"",""ресорт"",""спорт"",""ребенка"",""корабли"",""прошли""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0040.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","50","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""оскар"",""лошадей"",""полоска"",""людей"",""сушка"",""ушко"",""кинжал"",""ал"",""гребёнка"",""ресорт"",""спорт"",""ребенка"",""корабли"",""прошли""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0041","станок полировальный марка
 раскраска пчелка для детей
 продажа автогена сварка
@@ -552,7 +552,7 @@
 кормушка из коробки сока
 купить двуспальную кровать
 мартышка и очки читать
-","corpus/legacy_candidates/0041.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""марка"",""детей"",""сварка"",""голубей"",""невесты"",""тесты"",""орёл"",""пол"",""притока"",""кулак"",""шеллак"",""сока"",""кровать"",""читать""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0041.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""марка"",""детей"",""сварка"",""голубей"",""невесты"",""тесты"",""орёл"",""пол"",""притока"",""кулак"",""шеллак"",""сока"",""кровать"",""читать""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0042","семейка крудс смотреть по-русски
 индийский фильм всегда готов
 картинки мяса по-французски
@@ -567,7 +567,7 @@
 купить планшет в магнитогорске
 как завоевывать мужчин
 комиссионный магазин
-","corpus/legacy_candidates/0042.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""по-русски"",""готов"",""по-французски"",""крылов"",""ростове"",""наготове"",""танк"",""стимпанк"",""троицко-печорске"",""спеть"",""смотреть"",""магнитогорске"",""мужчин"",""магазин""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0042.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""по-русски"",""готов"",""по-французски"",""крылов"",""ростове"",""наготове"",""танк"",""стимпанк"",""троицко-печорске"",""спеть"",""смотреть"",""магнитогорске"",""мужчин"",""магазин""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0043","как пишется паралипипед
 международный женский день
 горящий тур ноябрь египет
@@ -582,7 +582,7 @@
 где обитают бегемоты
 как получить зеленый цвет
 как сделать солнце из конфет
-","corpus/legacy_candidates/0043.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","56","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""паралипипед"",""день"",""египет"",""тюлень"",""бондюранта"",""гранта"",""пингвин"",""берлин"",""работы"",""хлеб"",""рэп"",""бегемоты"",""цвет"",""конфет""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0043.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","56","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""паралипипед"",""день"",""египет"",""тюлень"",""бондюранта"",""гранта"",""пингвин"",""берлин"",""работы"",""хлеб"",""рэп"",""бегемоты"",""цвет"",""конфет""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0044","курить бамбук что это значит
 зачем коту усы и хвост
 егэ по химии задачи
@@ -597,7 +597,7 @@
 значенье имени хавронья
 редиска перец лук морковь
 зачем топтать мою любовь
-","corpus/legacy_candidates/0044.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","55","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""значит"",""хвост"",""задачи"",""рост"",""июне"",""накануне"",""бахромой"",""домой"",""межсезонья"",""комбайн"",""онлайн"",""хавронья"",""морковь"",""любовь""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0044.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","55","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""значит"",""хвост"",""задачи"",""рост"",""июне"",""накануне"",""бахромой"",""домой"",""межсезонья"",""комбайн"",""онлайн"",""хавронья"",""морковь"",""любовь""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0045","оскомину набила фраза
 корпоратив на новый год
 овечья шкура куклобаза
@@ -612,7 +612,7 @@
 гостиница вольтeр во львове
 узоры на ногтях из страз
 бюрократический экстаз
-","corpus/legacy_candidates/0045.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,8,8,8]","[""фраза"",""год"",""куклобаза"",""фагот"",""производитель"",""представитель"",""худеть"",""посмотреть"",""мове"",""продам"",""мадам"",""львове"",""страз"",""экстаз""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0045.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,8,8,8]","[""фраза"",""год"",""куклобаза"",""фагот"",""производитель"",""представитель"",""худеть"",""посмотреть"",""мове"",""продам"",""мадам"",""львове"",""страз"",""экстаз""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0046","бетховен лунная соната
 изготовление корзин
 рособоронзаказ зарплата
@@ -627,7 +627,7 @@
 стих про работников завода
 о если бы я только мог
 срок действия ключа истек
-","corpus/legacy_candidates/0046.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""соната"",""корзин"",""зарплата"",""мужчин"",""авокадо"",""пада"",""молодой"",""такой"",""погода"",""аппарат"",""склад"",""завода"",""мог"",""истек""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0046.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""соната"",""корзин"",""зарплата"",""мужчин"",""авокадо"",""пада"",""молодой"",""такой"",""погода"",""аппарат"",""склад"",""завода"",""мог"",""истек""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0047","костры и песни под гитару
 челябинский метеорит
 официальный сайт субару
@@ -642,7 +642,7 @@
 ул партизанская самара
 отложенный платеж мотив
 касимовский район архив
-","corpus/legacy_candidates/0047.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""гитару"",""метеорит"",""субару"",""бисквит"",""пары"",""фары"",""хир"",""тир"",""мадагаскара"",""прикол"",""стол"",""самара"",""мотив"",""архив""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0047.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""гитару"",""метеорит"",""субару"",""бисквит"",""пары"",""фары"",""хир"",""тир"",""мадагаскара"",""прикол"",""стол"",""самара"",""мотив"",""архив""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0048","мясное платье леди гаги
 нож нержавеющая сталь
 как сделать сумку из бумаги
@@ -657,7 +657,7 @@
 контроль хранения продуктов
 большая опера финал
 смотреть индийский сериал
-","corpus/legacy_candidates/0048.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""гаги"",""сталь"",""бумаги"",""кинофестиваль"",""глине"",""магазине"",""рязань"",""казань"",""фруктов"",""вокруг"",""звук"",""продуктов"",""финал"",""сериал""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0048.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""гаги"",""сталь"",""бумаги"",""кинофестиваль"",""глине"",""магазине"",""рязань"",""казань"",""фруктов"",""вокруг"",""звук"",""продуктов"",""финал"",""сериал""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0049","из рук ты угощала волка
 романтик с лепестками роз
 текст песни ёлка песни ёлка
@@ -672,7 +672,7 @@
 скачать сиреневый туман
 защиты от электротока
 как долететь до фукуока
-","corpus/legacy_candidates/0049.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","57","[9,8,9,8,9,9,8,8,9,8,9,8,9,9]","[""волка"",""роз"",""ёлка"",""слёз"",""грибами"",""губами"",""грызунов"",""основ"",""заняться"",""талисман"",""прислоняться"",""туман"",""электротока"",""фукуока""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0049.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","57","[9,8,9,8,9,9,8,8,9,8,9,8,9,9]","[""волка"",""роз"",""ёлка"",""слёз"",""грибами"",""губами"",""грызунов"",""основ"",""заняться"",""талисман"",""прислоняться"",""туман"",""электротока"",""фукуока""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0050","а было лето было лето
 царицынский военкомат
 измерить скорость интернета
@@ -687,7 +687,7 @@
 григорианские реформы
 как сшить из фетра ананас
 бразилия который час
-","corpus/legacy_candidates/0050.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""лето"",""военкомат"",""интернета"",""пад"",""сибаса"",""мясо"",""телепередач"",""мяч"",""нормы"",""дверей"",""зверей"",""реформы"",""ананас"",""час""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0050.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""лето"",""военкомат"",""интернета"",""пад"",""сибаса"",""мясо"",""телепередач"",""мяч"",""нормы"",""дверей"",""зверей"",""реформы"",""ананас"",""час""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0051","прокрастинация что это
 что показал олег знарок
 аэросмит купить билеты
@@ -702,7 +702,7 @@
 warcraft подать сигнал к атаке
 та-да-да-дам та-да-да-дам
 не отрекусь и не предам
-","corpus/legacy_candidates/0051.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","50","[9,8,9,8,9,9,8,8,9,8,8,7,8,8]","[""это"",""знарок"",""билеты"",""порог"",""цитата"",""ацетата"",""парика"",""звонка"",""знаки"",""человек"",""бег"",""атаке"",""та-да-да-дам"",""предам""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0051.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","50","[9,8,9,8,9,9,8,8,9,8,8,7,8,8]","[""это"",""знарок"",""билеты"",""порог"",""цитата"",""ацетата"",""парика"",""звонка"",""знаки"",""человек"",""бег"",""атаке"",""та-да-да-дам"",""предам""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0052","куда отправили гринёва
 чем можно наполировать
 планета обуви перово
@@ -717,7 +717,7 @@ warcraft подать сигнал к атаке
 тринадцатый знак зодиака
 поставить песню на звонок
 картофельно-мясной пирог
-","corpus/legacy_candidates/0052.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""гринёва"",""наполировать"",""перово"",""играть"",""гигиены"",""пены"",""тропой"",""попой"",""рака"",""телепередач"",""врач"",""зодиака"",""звонок"",""пирог""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0052.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""гринёва"",""наполировать"",""перово"",""играть"",""гигиены"",""пены"",""тропой"",""попой"",""рака"",""телепередач"",""врач"",""зодиака"",""звонок"",""пирог""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0053","рассказ о голубом просторе
 поющее ядро зенит
 мондео задний бампер в сборе
@@ -732,7 +732,7 @@ warcraft подать сигнал к атаке
 картошка на мясном бульоне
 из мавритании жених
 татуировки на двоих
-","corpus/legacy_candidates/0053.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""просторе"",""зенит"",""сборе"",""плит"",""интернете"",""пхукете"",""один"",""мужчин"",""районе"",""изосорбидадинитрат"",""реферат"",""бульоне"",""жених"",""двоих""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0053.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""просторе"",""зенит"",""сборе"",""плит"",""интернете"",""пхукете"",""один"",""мужчин"",""районе"",""изосорбидадинитрат"",""реферат"",""бульоне"",""жених"",""двоих""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0054","читать романы про пиратов
 обитель зла смотреть онлайн
 веб-камера онлайн саратов
@@ -747,7 +747,7 @@ warcraft подать сигнал к атаке
 пакетики для упаковки
 энергетический обмен
 макулатура и безмен
-","corpus/legacy_candidates/0054.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""пиратов"",""онлайн"",""саратов"",""дизайн"",""двое"",""такое"",""торрент"",""тимберленд"",""листовки"",""распродаж"",""эрмитаж"",""упаковки"",""обмен"",""безмен""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0054.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""пиратов"",""онлайн"",""саратов"",""дизайн"",""двое"",""такое"",""торрент"",""тимберленд"",""листовки"",""распродаж"",""эрмитаж"",""упаковки"",""обмен"",""безмен""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0055","момент затяжки шатунов
 герой ударного отряда
 актер владимир горбунов
@@ -762,7 +762,7 @@ warcraft подать сигнал к атаке
 интернет-магазин орхидей
 федеральный закон
 когда выйдет айфон
-","corpus/legacy_candidates/0055.txt","candidate","search_query_sequence","search_query_sequence","descriptive","12","39","[8,9,8,9,8,9,8,9,9,9,6,6]","[""шатунов"",""отряда"",""горбунов"",""димитровграда"",""святых"",""томагавка"",""шестерых"",""заявка"",""плоскостей"",""орхидей"",""закон"",""айфон""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0055.txt","candidate","search_query_sequence","search_query_sequence","descriptive","12","39","[8,9,8,9,8,9,8,9,9,9,6,6]","[""шатунов"",""отряда"",""горбунов"",""димитровграда"",""святых"",""томагавка"",""шестерых"",""заявка"",""плоскостей"",""орхидей"",""закон"",""айфон""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0056","антитабачная реклама
 бездепозитный капитал
 программа для рассылки спама
@@ -777,7 +777,7 @@ warcraft подать сигнал к атаке
 мультфильм история игрушек
 измайловский военкомат
 гранатовый браслет салат
-","corpus/legacy_candidates/0056.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","41","[9,8,9,8,9,9,7,8,9,8,8,9,8,8]","[""реклама"",""капитал"",""спама"",""канал"",""табако"",""собака"",""хай"",""николай"",""ракушек"",""читать"",""печать"",""игрушек"",""военкомат"",""салат""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0056.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","41","[9,8,9,8,9,9,7,8,9,8,8,9,8,8]","[""реклама"",""капитал"",""спама"",""канал"",""табако"",""собака"",""хай"",""николай"",""ракушек"",""читать"",""печать"",""игрушек"",""военкомат"",""салат""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0057","сертификат на рубероид
 хондроз и остеохондроз
 скачать программу для андроид
@@ -792,7 +792,7 @@ warcraft подать сигнал к атаке
 как выглядит сироп глюкозы
 клавиатурный тренажёр
 портсмутский мирный договор
-","corpus/legacy_candidates/0057.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""рубероид"",""остеохондроз"",""андроид"",""пылесос"",""обновкой"",""перловкой"",""фанатизм"",""сюрреализм"",""прогнозы"",""эксперимент"",""лент"",""глюкозы"",""тренажёр"",""договор""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0057.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""рубероид"",""остеохондроз"",""андроид"",""пылесос"",""обновкой"",""перловкой"",""фанатизм"",""сюрреализм"",""прогнозы"",""эксперимент"",""лент"",""глюкозы"",""тренажёр"",""договор""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0058","рекламное агентство анко
 смотреть фильм все в твоих руках
 как проявляется ветрянка
@@ -807,7 +807,7 @@ warcraft подать сигнал к атаке
 фипи открытый банк заданий
 бред питт оставил дженифер
 смотреть бесплатно гумми бер
-","corpus/legacy_candidates/0058.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""анко"",""руках"",""ветрянка"",""березниках"",""оживали"",""детали"",""образец"",""череповец"",""компаний"",""ортопед"",""кабинет"",""заданий"",""дженифер"",""бер""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0058.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""анко"",""руках"",""ветрянка"",""березниках"",""оживали"",""детали"",""образец"",""череповец"",""компаний"",""ортопед"",""кабинет"",""заданий"",""дженифер"",""бер""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0059","минута слава украина
 как починить ножной насос
 маруся раз два три калина
@@ -822,7 +822,7 @@ warcraft подать сигнал к атаке
 гугл поисковая система
 собака с челюстью вперед
 купить билет на самолет
-","corpus/legacy_candidates/0059.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","51","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""украина"",""насос"",""калина"",""поднос"",""свинины"",""гардемарины"",""часов"",""домов"",""схема"",""цветов"",""кротов"",""система"",""вперед"",""самолет""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0059.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","51","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""украина"",""насос"",""калина"",""поднос"",""свинины"",""гардемарины"",""часов"",""домов"",""схема"",""цветов"",""кротов"",""система"",""вперед"",""самолет""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0060","заказ закусок в лимузине
 куда смотреть глядеть взирать
 как выбрать виски в магазине
@@ -837,7 +837,7 @@ warcraft подать сигнал к атаке
 цель разработки бизнес-плана
 свердловский арбитражный суд
 бегущая строка сургут
-","corpus/legacy_candidates/0060.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""лимузине"",""взирать"",""магазине"",""покупать"",""земфира"",""мира"",""друг"",""услуг"",""плана"",""снос"",""спрос"",""бизнес-плана"",""суд"",""сургут""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0060.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""лимузине"",""взирать"",""магазине"",""покупать"",""земфира"",""мира"",""друг"",""услуг"",""плана"",""снос"",""спрос"",""бизнес-плана"",""суд"",""сургут""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0061","смотря насколько запятая
 как шпаклевать гипсокартон
 индустриальная речная
@@ -852,7 +852,7 @@ warcraft подать сигнал к атаке
 как удалить модпак от джова
 мужчина в розовом прикол
 сравнение команд футбол
-","corpus/confirmed/afisha-2014/0061.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""запятая"",""гипсокартон"",""речная"",""оон"",""серпуховке"",""каховке"",""дом"",""языком"",""одинцово"",""газ"",""матрас"",""джова"",""прикол"",""футбол""]","","not_assessed","","","not_assessed","[""afisha_2014_moscow""]","[{""id"":""afisha_2014_moscow"",""title"":""«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве"",""url"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/"",""publisher"":""Афиша Город"",""publication_date"":""2014-07-04"",""source_kind"":""editorial_primary_attribution"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Full ordered line match to the Afisha poem «Комиссионный в Одинцово». All 14 lines match in order after whitespace and punctuation normalization."
+","corpus/confirmed/afisha-2014/0061.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""запятая"",""гипсокартон"",""речная"",""оон"",""серпуховке"",""каховке"",""дом"",""языком"",""одинцово"",""газ"",""матрас"",""джова"",""прикол"",""футбол""]","","not_assessed","","","not_assessed","[""afisha_2014_moscow""]","{""afisha_2014_moscow"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/""}","[{""id"":""afisha_2014_moscow"",""title"":""«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве"",""url"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/"",""publisher"":""Афиша Город"",""publication_date"":""2014-07-04"",""source_kind"":""editorial_primary_attribution"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Full ordered line match to the Afisha poem «Комиссионный в Одинцово». All 14 lines match in order after whitespace and punctuation normalization."
 "legacy-0063","монокуляры для охоты
 лес пахнет дубом и сосной
 рыбалка лед коловороты
@@ -867,7 +867,7 @@ warcraft подать сигнал к атаке
 евгений папунаишвили
 температура батарей
 трава картинки для детей
-","corpus/legacy_candidates/0063.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","42","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""охоты"",""сосной"",""коловороты"",""проходной"",""кастораме"",""вьетнаме"",""гражданин"",""мелатонин"",""автомобили"",""антиквариат"",""самиздат"",""папунаишвили"",""батарей"",""детей""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0063.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","42","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""охоты"",""сосной"",""коловороты"",""проходной"",""кастораме"",""вьетнаме"",""гражданин"",""мелатонин"",""автомобили"",""антиквариат"",""самиздат"",""папунаишвили"",""батарей"",""детей""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0064","В свете дня, под шепот ветра,
 Мысли мчатся, как всегда.
 В интернете, словно в свете,
@@ -884,7 +884,7 @@ warcraft подать сигнал к атаке
 В мире слов и ярких фраз.
 Каждый день — как интернет-пространство,
 Каждый миг — как новый класс.
-","corpus/legacy_candidates/0064.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","74","[8,7,8,7,8,7,8,7,8,7,8,7,8,7,10,7]","[""ветра"",""всегда"",""свете"",""города"",""дорога"",""путь"",""слове"",""мечту"",""запретов"",""ответ"",""вектор"",""свет"",""счастье"",""фраз"",""интернет-пространство"",""класс""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0064.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","74","[8,7,8,7,8,7,8,7,8,7,8,7,8,7,10,7]","[""ветра"",""всегда"",""свете"",""города"",""дорога"",""путь"",""слове"",""мечту"",""запретов"",""ответ"",""вектор"",""свет"",""счастье"",""фраз"",""интернет-пространство"",""класс""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0065","перемешать столбцы в таблице
 итоги я меняю мир
 боль в животе и в пояснице
@@ -899,7 +899,7 @@ warcraft подать сигнал к атаке
 бесплатные ключи для доты
 гордеевский универмаг
 как по-английски здоровяк
-","corpus/legacy_candidates/0065.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","51","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""таблице"",""мир"",""пояснице"",""армавир"",""машину"",""пружину"",""приволок"",""каталог"",""охоты"",""район"",""сезон"",""доты"",""универмаг"",""здоровяк""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0065.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","51","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""таблице"",""мир"",""пояснице"",""армавир"",""машину"",""пружину"",""приволок"",""каталог"",""охоты"",""район"",""сезон"",""доты"",""универмаг"",""здоровяк""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0066","для чистоты эксперимента
 установить фордж на майнкрафт
 проверь себя и контрагента
@@ -914,7 +914,7 @@ warcraft подать сигнал к атаке
 культура речи реферат
 воскресным днем приходишь в дом
 потап и настя всё пучком
-","corpus/legacy_candidates/0066.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,9,8,8,8]","[""эксперимента"",""майнкрафт"",""контрагента"",""крафт"",""стенка"",""шевченко"",""фотоаппарат"",""ленинград"",""поросенка"",""мононитрат"",""котенка"",""реферат"",""дом"",""пучком""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0066.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,9,8,8,8]","[""эксперимента"",""майнкрафт"",""контрагента"",""крафт"",""стенка"",""шевченко"",""фотоаппарат"",""ленинград"",""поросенка"",""мононитрат"",""котенка"",""реферат"",""дом"",""пучком""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0067","гадание онлайн бесплатно
 игра престолов где читать
 айда на гоа и обратно
@@ -929,7 +929,7 @@ warcraft подать сигнал к атаке
 продажа автогена сварка
 продольно фрезерный станок
 как отключить фотопоток
-","corpus/legacy_candidates/0067.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","44","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""бесплатно"",""читать"",""обратно"",""качать"",""кладки"",""складки"",""фотошоп"",""робокоп"",""марка"",""завод"",""доход"",""сварка"",""станок"",""фотопоток""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0067.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","44","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""бесплатно"",""читать"",""обратно"",""качать"",""кладки"",""складки"",""фотошоп"",""робокоп"",""марка"",""завод"",""доход"",""сварка"",""станок"",""фотопоток""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0068","у госдумы появится собственный хор
 в чебоксарах задержан грабитель и вор
 мэр соседней самары покинул свой пост
@@ -949,7 +949,7 @@ warcraft подать сигнал к атаке
 во всех школах дзержинска введен карантин
 беспилотники в зону несут героин
 настоящая дружба не ищет причин
-","corpus/legacy_candidates/0068.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","89","[12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12]","[""хор"",""вор"",""пост"",""рост"",""слой"",""стальной"",""татуаж"",""краж"",""весной"",""собой"",""парфюм"",""бум"",""пекин"",""карантин"",""героин"",""причин""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0068.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","89","[12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12]","[""хор"",""вор"",""пост"",""рост"",""слой"",""стальной"",""татуаж"",""краж"",""весной"",""собой"",""парфюм"",""бум"",""пекин"",""карантин"",""героин"",""причин""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0069","день встречи осени с зимой
 фольксваген тигуан
 бери шинель пошли домой
@@ -962,7 +962,7 @@ warcraft подать сигнал к атаке
 знакомства абакан
 любовь зима самообман
 фундук миндаль пекан
-","corpus/legacy_candidates/0069.txt","candidate","search_query_sequence","search_query_sequence","descriptive","12","45","[8,6,8,6,8,6,8,6,8,6,8,6]","[""зимой"",""тигуан"",""домой"",""магадан"",""октябре"",""автопром"",""норе"",""роддом"",""карман"",""абакан"",""самообман"",""пекан""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0069.txt","candidate","search_query_sequence","search_query_sequence","descriptive","12","45","[8,6,8,6,8,6,8,6,8,6,8,6]","[""зимой"",""тигуан"",""домой"",""магадан"",""октябре"",""автопром"",""норе"",""роддом"",""карман"",""абакан"",""самообман"",""пекан""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0070","кафе гостиница россия
 классификация бригад
 бурденко нейрохирургия
@@ -977,13 +977,13 @@ warcraft подать сигнал к атаке
 коляска джедо бартатина
 а ты умеешь отшивать
 умом россию не понять
-","corpus/confirmed/afisha-2014/0070.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""россия"",""бригад"",""нейрохирургия"",""комбат"",""уставая"",""тверская"",""адидас"",""час"",""валентина"",""бой"",""сестрой"",""бартатина"",""отшивать"",""понять""]","","not_assessed","","","not_assessed","[""afisha_2014_moscow""]","[{""id"":""afisha_2014_moscow"",""title"":""«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве"",""url"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/"",""publisher"":""Афиша Город"",""publication_date"":""2014-07-04"",""source_kind"":""editorial_primary_attribution"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Full ordered line match to the Afisha poem «Мортал комбат». All 14 lines match in order after whitespace and punctuation normalization."
+","corpus/confirmed/afisha-2014/0070.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""россия"",""бригад"",""нейрохирургия"",""комбат"",""уставая"",""тверская"",""адидас"",""час"",""валентина"",""бой"",""сестрой"",""бартатина"",""отшивать"",""понять""]","","not_assessed","","","not_assessed","[""afisha_2014_moscow""]","{""afisha_2014_moscow"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/""}","[{""id"":""afisha_2014_moscow"",""title"":""«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве"",""url"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/"",""publisher"":""Афиша Город"",""publication_date"":""2014-07-04"",""source_kind"":""editorial_primary_attribution"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Full ordered line match to the Afisha poem «Мортал комбат». All 14 lines match in order after whitespace and punctuation normalization."
 "legacy-0071","ходор ходор ходор ходор
 ходор ходор холд зе дор
 холд зе дор холд зе дор
 ходор ходор холд зе дор
 опэн зе дор опен зе дор
-","corpus/legacy_candidates/0071.txt","candidate","search_query_sequence","search_query_sequence","descriptive","5","26","[8,7,6,7,8]","[""ходор"",""дор"",""дор"",""дор"",""дор""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0071.txt","candidate","search_query_sequence","search_query_sequence","descriptive","5","26","[8,7,6,7,8]","[""ходор"",""дор"",""дор"",""дор"",""дор""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0072","тетради с чистыми листами
 корпоративный шоколад
 смотреть онлайн кино с друзьями
@@ -998,7 +998,7 @@ warcraft подать сигнал к атаке
 игрушки литл пет шоп новинки
 плетение крутых ремней
 картинки про тупых парней
-","corpus/legacy_candidates/0072.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""листами"",""шоколад"",""друзьями"",""военкомат"",""паттайя"",""мясная"",""крестьян"",""афганистан"",""кузьминки"",""филиал"",""интеграл"",""новинки"",""ремней"",""парней""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0072.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""листами"",""шоколад"",""друзьями"",""военкомат"",""паттайя"",""мясная"",""крестьян"",""афганистан"",""кузьминки"",""филиал"",""интеграл"",""новинки"",""ремней"",""парней""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0073","рязань такси почасовая
 купонов море таганрог
 солянка сборная мясная
@@ -1013,7 +1013,7 @@ warcraft подать сигнал к атаке
 стихи про мед и винни-пуха
 синоним к слову диссонанс
 универсальный конферанс
-","corpus/legacy_candidates/0073.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""почасовая"",""таганрог"",""мясная"",""каталог"",""нарьян-маре"",""краснодаре"",""крестом"",""котом"",""слуха"",""музыкант"",""имплант"",""винни-пуха"",""диссонанс"",""конферанс""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0073.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""почасовая"",""таганрог"",""мясная"",""каталог"",""нарьян-маре"",""краснодаре"",""крестом"",""котом"",""слуха"",""музыкант"",""имплант"",""винни-пуха"",""диссонанс"",""конферанс""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0075","одежда скидки распродажа
 мои подписки мегафон
 песчаный берег фото пляжа
@@ -1028,7 +1028,7 @@ warcraft подать сигнал к атаке
 завод дирол в санкт-петербурге
 обогреватели зеркал
 определенный интеграл
-","corpus/legacy_candidates/0075.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""распродажа"",""мегафон"",""пляжа"",""сторон"",""капитала"",""спортзала"",""век"",""человек"",""екатеринбурге"",""панерай"",""выдумывай"",""санкт-петербурге"",""зеркал"",""интеграл""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0075.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""распродажа"",""мегафон"",""пляжа"",""сторон"",""капитала"",""спортзала"",""век"",""человек"",""екатеринбурге"",""панерай"",""выдумывай"",""санкт-петербурге"",""зеркал"",""интеграл""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0076","полезны ли лицу подтяжки
 как выглядит оригинал
 смотри на небо там барашки
@@ -1043,7 +1043,7 @@ warcraft подать сигнал к атаке
 как клеить пластырь на колено
 коляска авиатор в цвет
 принцесса пирлипат сюжет
-","corpus/legacy_candidates/0076.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","56","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""подтяжки"",""оригинал"",""барашки"",""журнал"",""татарстане"",""казахстане"",""ряд"",""индюшат"",""пентена"",""женой"",""угловой"",""колено"",""цвет"",""сюжет""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0076.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","56","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""подтяжки"",""оригинал"",""барашки"",""журнал"",""татарстане"",""казахстане"",""ряд"",""индюшат"",""пентена"",""женой"",""угловой"",""колено"",""цвет"",""сюжет""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0077","картинки кошки и котята
 часы работы сарафан
 бетховен лунная соната
@@ -1058,7 +1058,7 @@ warcraft подать сигнал к атаке
 как регулируются фары
 как воспроизвести реплей
 наращивание ногтей
-","corpus/legacy_candidates/0077.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","39","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""котята"",""сарафан"",""соната"",""вулкан"",""чекистов"",""теннисистов"",""виконт"",""южуралэлектроремонт"",""товары"",""мустификал"",""портал"",""фары"",""реплей"",""ногтей""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0077.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","39","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""котята"",""сарафан"",""соната"",""вулкан"",""чекистов"",""теннисистов"",""виконт"",""южуралэлектроремонт"",""товары"",""мустификал"",""портал"",""фары"",""реплей"",""ногтей""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0078","электрофотоглянцеватель
 а что тебе еще сказать
 шкафы трансформеры кровати
@@ -1073,7 +1073,7 @@ warcraft подать сигнал к атаке
 название для ресторана
 интермодальный коридор
 когда играет эквадор
-","corpus/legacy_candidates/0078.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""электрофотоглянцеватель"",""сказать"",""кровати"",""рисовать"",""зеленеет"",""пожалеет"",""мужчин"",""дельфин"",""туркменистана"",""автокад"",""подряд"",""ресторана"",""коридор"",""эквадор""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0078.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""электрофотоглянцеватель"",""сказать"",""кровати"",""рисовать"",""зеленеет"",""пожалеет"",""мужчин"",""дельфин"",""туркменистана"",""автокад"",""подряд"",""ресторана"",""коридор"",""эквадор""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0079","району нужен храм
 приди к святым мощам
 игра с самим собой
@@ -1090,7 +1090,7 @@ warcraft подать сигнал к атаке
 классификация бригад
 бурденко нейрохирургия
 играть в игру мортал комбат
-","corpus/legacy_candidates/0079.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[6,6,6,6,6,6,6,6,6,6,9,8,9,8]","[""храм"",""мощам"",""собой"",""тобой"",""зон"",""сторон"",""край"",""рай"",""хаб"",""генштаб"",""россия"",""бригад"",""нейрохирургия"",""комбат""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0079.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[6,6,6,6,6,6,6,6,6,6,9,8,9,8]","[""храм"",""мощам"",""собой"",""тобой"",""зон"",""сторон"",""край"",""рай"",""хаб"",""генштаб"",""россия"",""бригад"",""нейрохирургия"",""комбат""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0080","купить собаку чау-чау
 энергосервисный контракт
 перевести жэньминь жибао
@@ -1105,7 +1105,7 @@ warcraft подать сигнал к атаке
 инфраструктуру различают
 лак для ногтей от летуаль
 прогноз погоды на февраль
-","corpus/legacy_candidates/0080.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""чау-чау"",""контракт"",""жибао"",""контакт"",""сустава"",""слава"",""сатин"",""магазин"",""мигают"",""кирпичей"",""мелочей"",""различают"",""летуаль"",""февраль""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0080.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""чау-чау"",""контракт"",""жибао"",""контакт"",""сустава"",""слава"",""сатин"",""магазин"",""мигают"",""кирпичей"",""мелочей"",""различают"",""летуаль"",""февраль""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0081","розы стихи о любви
 серенада вечер тихий
 луна светит ярко
@@ -1131,7 +1131,7 @@ warcraft подать сигнал к атаке
 луна свет в темноте
 влюбленные поэзия чувств
 пары любовь бесконечная
-","corpus/legacy_candidates/0081.txt","candidate","search_query_sequence","search_query_sequence","descriptive","25","78","[7,8,6,8,7,6,7,5,9,9,8,8,8,9,7,7,10,9,7,7,6,7,6,9,9]","[""любви"",""тихий"",""ярко"",""стихи"",""аромат"",""ветер"",""покой"",""вместе"",""ночи"",""светятся"",""стихи"",""падают"",""воспоминания"",""любви"",""унисон"",""ночи"",""сбываются"",""вечные"",""рассвет"",""закат"",""сон"",""вместе"",""темноте"",""чувств"",""бесконечная""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0081.txt","candidate","search_query_sequence","search_query_sequence","descriptive","25","78","[7,8,6,8,7,6,7,5,9,9,8,8,8,9,7,7,10,9,7,7,6,7,6,9,9]","[""любви"",""тихий"",""ярко"",""стихи"",""аромат"",""ветер"",""покой"",""вместе"",""ночи"",""светятся"",""стихи"",""падают"",""воспоминания"",""любви"",""унисон"",""ночи"",""сбываются"",""вечные"",""рассвет"",""закат"",""сон"",""вместе"",""темноте"",""чувств"",""бесконечная""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0082","покровка ливневые стоки
 скайдайвер видео прыжок
 как приготовить рыбу хоки
@@ -1146,7 +1146,7 @@ warcraft подать сигнал к атаке
 гадать по книге перемен
 ультраструктура хромосом
 как гарри поттер стал отцом
-","corpus/legacy_candidates/0082.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,9,8,8,8]","[""стоки"",""прыжок"",""хоки"",""пирожок"",""андроид"",""стоит"",""покестоп"",""голеностоп"",""комете"",""мем"",""интернете"",""перемен"",""хромосом"",""отцом""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0082.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,9,8,8,8]","[""стоки"",""прыжок"",""хоки"",""пирожок"",""андроид"",""стоит"",""покестоп"",""голеностоп"",""комете"",""мем"",""интернете"",""перемен"",""хромосом"",""отцом""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0083","спецификация растений
 миниатюрный диалог
 картинки время приключений
@@ -1161,7 +1161,7 @@ warcraft подать сигнал к атаке
 восстановление системы
 мадагаскарский таракан
 как правильно сварить стакан
-","corpus/legacy_candidates/0083.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","40","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""растений"",""диалог"",""приключений"",""налог"",""мальвины"",""мужчины"",""мегафон"",""комбинезон"",""схемы"",""суд"",""институт"",""системы"",""таракан"",""стакан""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0083.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","40","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""растений"",""диалог"",""приключений"",""налог"",""мальвины"",""мужчины"",""мегафон"",""комбинезон"",""схемы"",""суд"",""институт"",""системы"",""таракан"",""стакан""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0084","ассоциация юристов
 торт на крестины фото торт
 израиль отзывы туристов
@@ -1176,7 +1176,7 @@ warcraft подать сигнал к атаке
 жена малахова андрея
 фонвизин недоросль читать
 реклама в хроме как убрать
-","corpus/legacy_candidates/0084.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""юристов"",""торт"",""туристов"",""порт"",""смоленске"",""ленский"",""томат"",""дифавтомат"",""матфея"",""раз"",""ваз"",""андрея"",""читать"",""убрать""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0084.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""юристов"",""торт"",""туристов"",""порт"",""смоленске"",""ленский"",""томат"",""дифавтомат"",""матфея"",""раз"",""ваз"",""андрея"",""читать"",""убрать""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0085","кофе утренний рассвет
 небо розовеет восток
 птицы начинают петь
@@ -1193,7 +1193,7 @@ warcraft подать сигнал к атаке
 небо в облаках нежных
 птицы создают мелодию
 день солнечный яркий
-","corpus/legacy_candidates/0085.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","53","[7,8,7,6,6,9,7,6,7,9,8,7,7,7,9,6]","[""рассвет"",""восток"",""петь"",""надежды"",""утра"",""облаков"",""щебечут"",""впереди"",""свежий"",""края"",""высоко"",""обещаний"",""тепло"",""нежных"",""мелодию"",""яркий""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0085.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","53","[7,8,7,6,6,9,7,6,7,9,8,7,7,7,9,6]","[""рассвет"",""восток"",""петь"",""надежды"",""утра"",""облаков"",""щебечут"",""впереди"",""свежий"",""края"",""высоко"",""обещаний"",""тепло"",""нежных"",""мелодию"",""яркий""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0086","насколько вы умны ответы
 рисунки вазы для цветов
 агент ру авиабилеты
@@ -1208,7 +1208,7 @@ warcraft подать сигнал к атаке
 где продуктовый теплый стан
 костюм лиса комбинезон
 ортопедический салон
-","corpus/legacy_candidates/0086.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,9,8,8,8]","[""ответы"",""цветов"",""авиабилеты"",""плодов"",""краски"",""хаски"",""королей"",""детей"",""интернета"",""казахстан"",""автопоэта"",""стан"",""комбинезон"",""салон""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0086.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,9,8,8,8]","[""ответы"",""цветов"",""авиабилеты"",""плодов"",""краски"",""хаски"",""королей"",""детей"",""интернета"",""казахстан"",""автопоэта"",""стан"",""комбинезон"",""салон""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0087","дождь капли стучат окно
 тучи небо затянули
 гроза вдали сверкает
@@ -1229,7 +1229,7 @@ warcraft подать сигнал к атаке
 дождь под зонтом идешь
 тучи город укрылся
 гроза закончилась
-","corpus/legacy_candidates/0087.txt","candidate","search_query_sequence","search_query_sequence","descriptive","20","63","[7,8,7,7,7,8,6,7,9,5,8,7,7,9,9,8,8,6,7,6]","[""окно"",""затянули"",""сверкает"",""листьев"",""плывут"",""вдали"",""земля"",""расступаются"",""раскаты"",""воздух"",""восток"",""небо"",""асфальте"",""просветы"",""усиливается"",""потемнело"",""удары"",""идешь"",""укрылся"",""закончилась""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0087.txt","candidate","search_query_sequence","search_query_sequence","descriptive","20","63","[7,8,7,7,7,8,6,7,9,5,8,7,7,9,9,8,8,6,7,6]","[""окно"",""затянули"",""сверкает"",""листьев"",""плывут"",""вдали"",""земля"",""расступаются"",""раскаты"",""воздух"",""восток"",""небо"",""асфальте"",""просветы"",""усиливается"",""потемнело"",""удары"",""идешь"",""укрылся"",""закончилась""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0088","образование фосфатов
 приставка рынок садовод
 образование уратов
@@ -1244,7 +1244,7 @@ warcraft подать сигнал к атаке
 востребованные смартфоны
 отель на гоа аква бей
 стихи про галку для детей
-","corpus/legacy_candidates/0088.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","41","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""фосфатов"",""садовод"",""уратов"",""маслозавод"",""дракона"",""рулона"",""водоворот"",""оборот"",""сезоны"",""афганистан"",""меридиан"",""смартфоны"",""бей"",""детей""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0088.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","41","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""фосфатов"",""садовод"",""уратов"",""маслозавод"",""дракона"",""рулона"",""водоворот"",""оборот"",""сезоны"",""афганистан"",""меридиан"",""смартфоны"",""бей"",""детей""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0089","торговый центр тропа коньково
 цветочный форум москвичей
 модель оксана казакова
@@ -1259,7 +1259,7 @@ warcraft подать сигнал к атаке
 подарочная упаковка
 продажа камуфляжных газ
 скачать все песни горилаз
-","corpus/legacy_candidates/0089.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","44","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""коньково"",""москвичей"",""казакова"",""ногтей"",""новинки"",""картинки"",""поликарбонат"",""военкомат"",""минусовка"",""привет"",""лет"",""упаковка"",""газ"",""горилаз""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0089.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","44","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""коньково"",""москвичей"",""казакова"",""ногтей"",""новинки"",""картинки"",""поликарбонат"",""военкомат"",""минусовка"",""привет"",""лет"",""упаковка"",""газ"",""горилаз""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0090","пословица со словом ссора
 потап и настя все пучком
 проверка роспотребнадзора
@@ -1274,7 +1274,7 @@ warcraft подать сигнал к атаке
 смотреть хвостатые вояки
 чехлы на ситроен хэтчбек
 витрувианский человек
-","corpus/confirmed/afisha-2014/0090.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""ссора"",""пучком"",""роспотребнадзора"",""крючком"",""кузьминки"",""картинки"",""грин"",""мужчин"",""терияки"",""детей"",""корней"",""вояки"",""хэтчбек"",""человек""]","","not_assessed","","","not_assessed","[""afisha_2014_moscow""]","[{""id"":""afisha_2014_moscow"",""title"":""«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве"",""url"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/"",""publisher"":""Афиша Город"",""publication_date"":""2014-07-04"",""source_kind"":""editorial_primary_attribution"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Full ordered line match to the Afisha poem «Витрувианский человек». All 14 lines match in order after whitespace and punctuation normalization."
+","corpus/confirmed/afisha-2014/0090.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","46","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""ссора"",""пучком"",""роспотребнадзора"",""крючком"",""кузьминки"",""картинки"",""грин"",""мужчин"",""терияки"",""детей"",""корней"",""вояки"",""хэтчбек"",""человек""]","","not_assessed","","","not_assessed","[""afisha_2014_moscow""]","{""afisha_2014_moscow"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/""}","[{""id"":""afisha_2014_moscow"",""title"":""«А ты умеешь отшивать»: Юрий Сапрыкин читает стихи «Автопоэта» о Москве"",""url"":""https://daily.afisha.ru/archive/gorod/entertainment/a-ty-umeesh-otshivat-yuriy-saprykin-chitaet-stihi-avtopoeta-o-moskve/"",""publisher"":""Афиша Город"",""publication_date"":""2014-07-04"",""source_kind"":""editorial_primary_attribution"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Full ordered line match to the Afisha poem «Витрувианский человек». All 14 lines match in order after whitespace and punctuation normalization."
 "legacy-0091","когда солить капусту в марте
 все направления в стрит-арте
 как завязать бант на подарке
@@ -1291,7 +1291,7 @@ warcraft подать сигнал к атаке
 когда скворцы начнут скворчать
 как целоваться по-французски
 бобслей спортсмены перегрузки
-","corpus/legacy_candidates/0091.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","57","[9,9,9,9,8,8,9,9,8,8,9,9,8,8,9,9]","[""марте"",""стрит-арте"",""подарке"",""мультиварке"",""сапоги"",""тайги"",""примеры"",""шумеры"",""весна"",""лизуна"",""универмаги"",""бумаги"",""скачать"",""скворчать"",""по-французски"",""перегрузки""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0091.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","57","[9,9,9,9,8,8,9,9,8,8,9,9,8,8,9,9]","[""марте"",""стрит-арте"",""подарке"",""мультиварке"",""сапоги"",""тайги"",""примеры"",""шумеры"",""весна"",""лизуна"",""универмаги"",""бумаги"",""скачать"",""скворчать"",""по-французски"",""перегрузки""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0092","предупреждающие знаки
 поём английский алфавит
 авито кострома собаки
@@ -1306,7 +1306,7 @@ warcraft подать сигнал к атаке
 куплю избу с громоотводом
 гамак подушка кот кровать
 я не умею танцевать
-","corpus/legacy_candidates/0092.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","44","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""знаки"",""алфавит"",""собаки"",""плодовит"",""диета"",""интернета"",""скорпион"",""айфон"",""родом"",""рариовок"",""блок"",""громоотводом"",""кровать"",""танцевать""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0092.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","44","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""знаки"",""алфавит"",""собаки"",""плодовит"",""диета"",""интернета"",""скорпион"",""айфон"",""родом"",""рариовок"",""блок"",""громоотводом"",""кровать"",""танцевать""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0093","играл скрипач в осеннем сквере
 и ты давай пересдавай
 фотообои в интерьере
@@ -1321,7 +1321,7 @@ warcraft подать сигнал к атаке
 таблица времени вопросов
 комплект сцепления матиз
 во времена шенгенских виз
-","corpus/legacy_candidates/0093.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""сквере"",""пересдавай"",""интерьере"",""край"",""аккумулятор"",""идентификатор"",""опять"",""прочитать"",""запросов"",""стеновой"",""уренгой"",""вопросов"",""матиз"",""виз""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0093.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","45","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""сквере"",""пересдавай"",""интерьере"",""край"",""аккумулятор"",""идентификатор"",""опять"",""прочитать"",""запросов"",""стеновой"",""уренгой"",""вопросов"",""матиз"",""виз""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0094","трамвай стиральные машины
 новокручининская сош
 скачать красивые машины
@@ -1336,7 +1336,7 @@ warcraft подать сигнал к атаке
 эвакуатор для тойоты
 олимпиада профи край
 часы настенные май тай
-","corpus/legacy_candidates/0094.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""машины"",""сош"",""машины"",""зож"",""кофемашина"",""кофемашина"",""стерлитамак"",""флаг"",""работы"",""спорт"",""ресорт"",""тойоты"",""край"",""тай""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0094.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""машины"",""сош"",""машины"",""зож"",""кофемашина"",""кофемашина"",""стерлитамак"",""флаг"",""работы"",""спорт"",""ресорт"",""тойоты"",""край"",""тай""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0095","картинки злаковых растений
 ульяновский районный суд
 доска бесплатных объявлений
@@ -1351,7 +1351,7 @@ warcraft подать сигнал к атаке
 октаэдр из бумаги схема
 несчастный случай снег идёт
 рабочий календарь на год
-","corpus/legacy_candidates/0095.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""растений"",""суд"",""объявлений"",""сургут"",""гальчино"",""чиполлино"",""роз"",""нефроптоз"",""проблема"",""торрент"",""инструмент"",""схема"",""идёт"",""год""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0095.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""растений"",""суд"",""объявлений"",""сургут"",""гальчино"",""чиполлино"",""роз"",""нефроптоз"",""проблема"",""торрент"",""инструмент"",""схема"",""идёт"",""год""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0096","забвенье сознанье забвенье
 таблица размеров планет
 мгновения или мгновенья
@@ -1371,7 +1371,7 @@ warcraft подать сигнал к атаке
 три года аккорды скачать
 забвение права на поиск
 фамилия подпись печать
-","corpus/legacy_candidates/0096.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","55","[9,8,9,8,9,8,9,8,9,8,9,8,9,8,9,8]","[""забвенье"",""планет"",""мгновенья"",""интернет"",""раскраски"",""надзор"",""сказки"",""кругозор"",""усталый"",""понять"",""шестипалый"",""уточнять"",""вибропояс"",""скачать"",""поиск"",""печать""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0096.txt","candidate","search_query_sequence","search_query_sequence","descriptive","16","55","[9,8,9,8,9,8,9,8,9,8,9,8,9,8,9,8]","[""забвенье"",""планет"",""мгновенья"",""интернет"",""раскраски"",""надзор"",""сказки"",""кругозор"",""усталый"",""понять"",""шестипалый"",""уточнять"",""вибропояс"",""скачать"",""поиск"",""печать""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0097","фолликулярная ангина
 игра спасение зверят
 пропаренная древесина
@@ -1386,7 +1386,7 @@ warcraft подать сигнал к атаке
 светодиод ватт радиатор
 купить билет на самолёт
 костюм снежка на новый год
-","corpus/legacy_candidates/0097.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""ангина"",""зверят"",""древесина"",""спят"",""производитель"",""исполнитель"",""дней"",""идей"",""калькулятор"",""основ"",""слов"",""радиатор"",""самолёт"",""год""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0097.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","47","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""ангина"",""зверят"",""древесина"",""спят"",""производитель"",""исполнитель"",""дней"",""идей"",""калькулятор"",""основ"",""слов"",""радиатор"",""самолёт"",""год""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0098","как научиться целоваться
 древнеяпонский календарь
 добрынинская как добраться
@@ -1401,7 +1401,7 @@ warcraft подать сигнал к атаке
 два мюмзика летали в мове
 смотреть онлайн король рыбак
 как сделать лучше просто так
-","corpus/legacy_candidates/0098.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""целоваться"",""календарь"",""добраться"",""январь"",""победитель"",""производитель"",""туарег"",""саундтрек"",""ростове"",""открывал"",""универсал"",""мове"",""рыбак"",""так""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0098.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","54","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""целоваться"",""календарь"",""добраться"",""январь"",""победитель"",""производитель"",""туарег"",""саундтрек"",""ростове"",""открывал"",""универсал"",""мове"",""рыбак"",""так""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0099","проекционная реклама
 стоматология миасс
 поговори со мною мама
@@ -1416,7 +1416,7 @@ warcraft подать сигнал к атаке
 как сделать снежную лопату
 оформить визу в сингапур
 приколы с именем артур
-","corpus/legacy_candidates/0099.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","50","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""реклама"",""миасс"",""мама"",""маз"",""эраста"",""паста"",""страсть"",""часть"",""мяту"",""котом"",""потом"",""лопату"",""сингапур"",""артур""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0099.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","50","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""реклама"",""миасс"",""мама"",""маз"",""эраста"",""паста"",""страсть"",""часть"",""мяту"",""котом"",""потом"",""лопату"",""сингапур"",""артур""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "legacy-0100","коллекционные монеты
 расчет дисперсии пример
 насколько вы умны ответы
@@ -1431,25 +1431,158 @@ warcraft подать сигнал к атаке
 мой снегоход расход бензина
 как появилось слово ок
 посуда пчёлка каталог
-","corpus/legacy_candidates/0100.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""монеты"",""пример"",""ответы"",""костюмер"",""короткий"",""носоглотки"",""бид"",""кредит"",""бензина"",""аристон"",""салон"",""бензина"",""ок"",""каталог""]","","not_assessed","","","not_assessed","[]","[]","","","","","not_assessed","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
+","corpus/legacy_candidates/0100.txt","candidate","search_query_sequence","search_query_sequence","descriptive","14","49","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""монеты"",""пример"",""ответы"",""костюмер"",""короткий"",""носоглотки"",""бид"",""кредит"",""бензина"",""аристон"",""салон"",""бензина"",""ок"",""каталог""]","","not_assessed","","","not_assessed","[]","{}","[]","","","not_assessed","","false","Слоговые числа вычислены подсчётом гласных. Это не определяет ударения и не доказывает метр; схема рифмовки требует фонетической и ручной проверки.","Preserved from the previous repository archive; no independent source match has been established."
 "autopoet-omsk-2017-0001","комсомолец бурятии вам
 серебро я тебе не отдам
 что такое шафран
 рейс москва ереван
 пожелания выпускникам
-","corpus/confirmed/academic-2017-limerick-0001.txt","confirmed","query_limerick","limerick","academic_source_identifies_limerick","5","16","[9,9,6,6,9]","[""вам"",""отдам"",""шафран"",""ереван"",""выпускникам""]","","not_assessed","AABBA","exact_end_rhyme","manual_annotation","[""omsk_2017_autopoet_example""]","[{""id"":""omsk_2017_autopoet_example"",""title"":""«Яндекс. Рефераты»: поэтика абсурда"",""url"":""https://files.omsu.ru/science/materialy-konferentsiy/2017/%D0%9E%D0%BC%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BD%D0%B0%D1%83%D1%87%D0%BD%D1%8B%D0%B5%20%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F.compressed.pdf"",""publisher"":""Омский государственный университет им. Ф.М. Достоевского"",""publication_date"":""2017-12-29"",""source_kind"":""academic_publication_with_direct_autopoet_example"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","22","","","","not_assessed","false","Пятистрочная форма и схема AABBA соответствуют описанию лимерика в академической публикации. Метр не размечен.","Five-line limerick explicitly attributed to Yandex Autopoet in a 2017 Omsk State University conference paper; paper cites the original Autopoet result URL. Rights not assessed."
-"azimuth-2022-p68-b01","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":68,""block"":1}]","68","1","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p68-b02","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":68,""block"":2}]","68","2","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p68-b03","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":68,""block"":3}]","68","3","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p68-b04","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":68,""block"":4}]","68","4","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p68-b05","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":68,""block"":5}]","68","5","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b01","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":1}]","69","1","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b02","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":2}]","69","2","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b03","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":3}]","69","3","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b04","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":4}]","69","4","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b05","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":5}]","69","5","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b06","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":6}]","69","6","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b07","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":7}]","69","7","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b08","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":8}]","69","8","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b09","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":9}]","69","9","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
-"azimuth-2022-p69-b10","","","publisher_attributed","search_query_sequence","search_query_sequence","visual_catalogue_classification","","","","","","not_assessed","","","not_assessed","[""azimuth_2022_autopoet""]","[{""id"":""azimuth_2022_autopoet"",""title"":""Стихи ИИ"",""publisher"":""ВашАзимут"",""publication_date"":""2022-08-25"",""url"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf"",""source_page"":69,""block"":10}]","69","10","not_transcribed_permission_required","not_checked_against_legacy","permission_required","false","Каталожная запись по визуально отделённому блоку в разделе «Стихи ИИ». Полный текст не включён: журнал ограничивает перепечатку письменным разрешением.","Metadata-only record. Не считать полнотекстовой или подтверждённо уникальной записью до получения разрешения и сверки текста."
+","corpus/confirmed/academic-2017-limerick-0001.txt","confirmed","query_limerick","limerick","academic_source_identifies_limerick","5","16","[9,9,6,6,9]","[""вам"",""отдам"",""шафран"",""ереван"",""выпускникам""]","","not_assessed","AABBA","exact_end_rhyme","manual_annotation","[""omsk_2017_autopoet_example""]","{""omsk_2017_autopoet_example"":""https://files.omsu.ru/science/materialy-konferentsiy/2017/Омские%20научные%20чтения.compressed.pdf""}","[{""id"":""omsk_2017_autopoet_example"",""title"":""«Яндекс. Рефераты»: поэтика абсурда"",""url"":""https://files.omsu.ru/science/materialy-konferentsiy/2017/%D0%9E%D0%BC%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BD%D0%B0%D1%83%D1%87%D0%BD%D1%8B%D0%B5%20%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F.compressed.pdf"",""publisher"":""Омский государственный университет им. Ф.М. Достоевского"",""publication_date"":""2017-12-29"",""source_kind"":""academic_publication_with_direct_autopoet_example"",""attribution_level"":""explicit"",""rights_status"":""not_assessed""}]","22","","not_assessed","","false","Пятистрочная форма и схема AABBA соответствуют описанию лимерика в академической публикации. Метр не размечен.","Five-line limerick explicitly attributed to Yandex Autopoet in a 2017 Omsk State University conference paper; paper cites the original Autopoet result URL. Rights not assessed."
+"azimuth-2022-p68-b01","какого мая на работу
+смотреть онлайн чм хоккей
+кончита вурст без грима фото
+скачать бесплатно хромакей
+прогноз погоды до июня
+бренд лошадиного шампуня
+как целоваться не взасос
+как выбрать робот-пылесос
+метаморфоза сектор газа
+гороховец овощебаза
+как быть когда не знаешь как
+маршак есенин пастернак
+","legacy/autopoet_confirmed/azimuth-2022/001.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","12","44","[9,6,9,8,9,9,8,8,9,9,8,8]","[""работу"",""хоккей"",""фото"",""хромакей"",""июня"",""шампуня"",""взасос"",""робот-пылесос"",""газа"",""овощебаза"",""как"",""пастернак""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","68","1","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p68-b02","тест на беременность смотреть
+гранатовый браслет
+штаны надеть или одеть
+букеты из конфет
+бетховен зоомагазин
+прикол я толстый кот
+программа пресса для мужчин
+бабайка перевод
+","legacy/autopoet_confirmed/azimuth-2022/002.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","8","25","[8,6,8,6,8,6,8,6]","[""смотреть"",""браслет"",""одеть"",""конфет"",""зоомагазин"",""кот"",""мужчин"",""перевод""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","68","2","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p68-b03","тамбов мужчина средний рост
+куда пойти в Москве в июне
+иван тургенев накануне
+чикаго платье с бахромой
+кальян купить курить домой
+все сериалы межсезонья
+сломался кухонный комбайн
+малефисента фильм онлайн
+значенье имени хавронья
+редиска перец лук морковь
+зачем топтать мою любовь
+","legacy/autopoet_confirmed/azimuth-2022/003.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","11","41","[8,9,9,8,8,9,8,8,9,8,8]","[""рост"",""июне"",""накануне"",""бахромой"",""домой"",""межсезонья"",""комбайн"",""онлайн"",""хавронья"",""морковь"",""любовь""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","68","3","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p68-b04","как сделать бомбочку из спичек
+умом россию не понять
+джузеппе верди травиата
+скачать
+","legacy/autopoet_confirmed/azimuth-2022/004.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","4","13","[9,8,9,2]","[""спичек"",""понять"",""травиата"",""скачать""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","68","4","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p68-b05","фильм ужасов про психбольницу
+я ехала домой романс
+алло инкогнито проверить
+баланс
+","legacy/autopoet_confirmed/azimuth-2022/005.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","4","12","[9,8,9,2]","[""психбольницу"",""романс"",""проверить"",""баланс""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","68","5","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b01","как позвонить в сбербанк россии
+возьму в аренду самосвал
+лечение гипертонии
+стендап пузатый генерал
+измерить скорость интернета
+литературная газета
+фильм достучаться до небес
+код магнитолы мерседес
+вакансии в североморске
+что значит слово реапод
+несчастный случай снег идёт
+цена на шубы в пятигорске
+лес пахнет дубом и сосной
+я просто должен быть с тобой
+","legacy/autopoet_confirmed/azimuth-2022/006.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","53","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""россии"",""самосвал"",""гипертонии"",""генерал"",""интернета"",""газета"",""небес"",""мерседес"",""североморске"",""реапод"",""идёт"",""пятигорске"",""сосной"",""тобой""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","1","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b02","пластинчатый теплообменник
+доска позора сыктывкар
+завод резиновых изделий
+нуар
+","legacy/autopoet_confirmed/azimuth-2022/007.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","4","9","[9,8,9,2]","[""теплообменник"",""сыктывкар"",""изделий"",""нуар""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","2","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b03","чехол на снегоход ямаха
+онлайн канал прямой эфир
+когда родился росомаха
+энергетический вампир
+","legacy/autopoet_confirmed/azimuth-2022/008.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","4","13","[9,8,9,8]","[""ямаха"",""эфир"",""росомаха"",""вампир""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","3","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b04","шагает солнце по бульварам
+как пишется менталитет
+чуваши родственны татарам
+психологический портрет
+цвет итальянского ореха
+аттракцион автобус смеха
+индийский парный барабан
+гостиница биробиджан
+периметр параллелограмма
+тест рыбкина на дальтонизм
+как вылечить алкоголизм
+эмоции и цирк программа
+китайское лекарство спрей
+туман который ест людей
+","legacy/autopoet_confirmed/azimuth-2022/009.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","43","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""бульварам"",""менталитет"",""татарам"",""портрет"",""ореха"",""смеха"",""барабан"",""биробиджан"",""параллелограмма"",""дальтонизм"",""алкоголизм"",""программа"",""спрей"",""людей""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","4","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b05","учитель плохо объясняет
+есенин черный человек
+стих птичка божия не знает
+газманов белый белый снег
+анализ сайта на ошибки
+распознавание улыбки
+любовь без слов индийский фильм
+воспоминание мультфильм
+значение культуры речи
+файв группа клипы бай бай бай
+авито красноярский край
+айн рэнд атлант расправил плечи
+как сделать чтобы муж отстал
+элементарно сериал
+","legacy/autopoet_confirmed/azimuth-2022/010.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""объясняет"",""человек"",""знает"",""снег"",""ошибки"",""улыбки"",""фильм"",""мультфильм"",""речи"",""бай"",""край"",""плечи"",""отстал"",""сериал""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","5","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b06","невестка тратит много денег
+купить неоновый костюм
+недорогой жене в подарок
+парфюм
+","legacy/autopoet_confirmed/azimuth-2022/011.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","4","12","[9,8,9,2]","[""денег"",""костюм"",""подарок"",""парфюм""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","6","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b07","она твердила разлюбила
+москва пхукет купить билет
+онлайн гадания бесплатно
+да нет
+","legacy/autopoet_confirmed/azimuth-2022/012.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","4","12","[9,8,9,2]","[""разлюбила"",""билет"",""бесплатно"",""нет""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","7","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b08","тест на характер человека
+что подарить на новый год
+синоним к слову картотека
+а снег идёт а снег идёт
+енотовидная собака
+парфюм по знаку зодиака
+как увеличить капитал
+скачать владимирский централ
+пусть говорят официальный
+не плачь и жди меня домой
+стерилизатор паровой
+костюм джедая карнавальный
+картон асбестовый каон
+как затуманить задний фон
+","legacy/autopoet_confirmed/azimuth-2022/013.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","52","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""человека"",""год"",""картотека"",""идёт"",""собака"",""зодиака"",""капитал"",""централ"",""официальный"",""домой"",""паровой"",""карнавальный"",""каон"",""фон""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","8","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b09","тороидальный трансформатор
+где посмотреть левиафан
+скачать бесплатно архиватор
+купить надёжный сарафан
+рассказ набокова лолита
+а почему метро закрыто
+аккорды песни выдыхай
+супергерои монстер хай
+как сделать йогурт в мультиварке
+картошка с мясом сделать как
+порода маленьких собак
+интимная прогулка в парке
+оставить доллары рубли
+что делать праздники прошли
+","legacy/autopoet_confirmed/azimuth-2022/014.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","14","48","[9,8,9,8,9,9,8,8,9,8,8,9,8,8]","[""трансформатор"",""левиафан"",""архиватор"",""сарафан"",""лолита"",""закрыто"",""выдыхай"",""хай"",""мультиварке"",""как"",""собак"",""парке"",""рубли"",""прошли""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","9","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
+"azimuth-2022-p69-b10","рецепт рассыпчатого риса
+купить стеклянные шары
+я так хотела быть актрисой
+кому данайские дары
+определение куратор
+январь канары оператор
+что означает слово лезть
+скажи мне яндекс кто я есть
+","legacy/autopoet_confirmed/azimuth-2022/015.txt","confirmed","search_query_sequence","search_query_sequence","descriptive","8","29","[9,8,9,8,9,9,8,8]","[""риса"",""шары"",""актрисой"",""дары"",""куратор"",""оператор"",""лезть"",""есть""]","","pending_machine_analysis","","","pending_machine_analysis","[""azimuth_2022_autopoet""]","{""azimuth_2022_autopoet"":""https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf""}","","69","10","permission_granted","{""grantor"":""Yandex"",""basis"":""repository_owner_attestation"",""document_path"":null,""independently_reviewed"":false,""scope"":""republication of underlying Yandex Autopoet poem texts transcribed from this source"",""exclusions"":[""magazine introduction"",""editorial layout"",""photographs"",""illustrations"",""other magazine materials""],""note"":""The repository owner states that Yandex granted permission to republish the poems. The permission instrument and exact terms have not been independently reviewed in this repository.""}","false","Текст сверен с визуально отделённым блоком источника. Метр и рифмовка ожидают фонетического анализа; автоматические результаты будут отмечены как кандидаты.","Yandex Autopoet poem; page and visual block boundaries checked against the PDF."
