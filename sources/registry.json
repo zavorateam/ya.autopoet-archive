@@ -136,12 +136,20 @@
       "source_kind": "publisher_magazine_section",
       "attribution_level": "explicit_context",
       "evidence": "Раздел на печатных страницах 68–69 прямо описывает подборку как произведения Яндекс.Автопоэта; вступление на стр. 68 объясняет происхождение строк из поисковых запросов и устройство сервиса. Визуально отделяются 15 блоков строк.",
-      "rights_status": "permission_required",
-      "rights_note": "В выходных данных журнала указано: перепечатка материалов возможна только с письменного разрешения редакции. Полные тексты в датасет не копируются до получения разрешения.",
+      "rights_status": "permission_granted",
+      "rights_note": "Repository owner states that Yandex granted permission to republish the underlying Yandex Autopoet poem texts in this section. The permission instrument and scope have not been independently reviewed in this repository; the claimed scope is limited to the poem texts, not the magazine introduction, layout, photographs, illustrations or other editorial material. The magazine colophon separately states that republication of its materials requires written permission from the editor.",
       "page_range": "68-69",
       "page_count": 84,
       "fetchable": false,
-      "capture_note": "PDF доступен по публичному URL; двустраничная подборка описана и каталогизирована вручную. Не публиковать бинарную копию и полные тексты без разрешения."
+      "capture_note": "PDF доступен по публичному URL; двустраничная подборка описана и каталогизирована вручную. Не публиковать бинарную копию и полные тексты без разрешения.",
+      "rights_evidence": {
+        "grantor": "Yandex",
+        "basis": "repository_owner_attestation",
+        "document_path": null,
+        "independently_reviewed": false,
+        "scope": "underlying Yandex Autopoet poem texts only",
+        "exclude_editorial_material": true
+      }
     }
   ]
 }
