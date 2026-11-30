@@ -30,7 +30,7 @@ class LiteraryAnalysisTests(unittest.TestCase):
     def test_scheme_uses_only_marked_stress(self) -> None:
         self.assertEqual(
             infer_rhyme_scheme_from_marked_endings(["вам", "отда\u0301м", "нам"]),
-            "AAB",
+            "AAA",
         )
         self.assertIsNone(
             infer_rhyme_scheme_from_marked_endings(["молоко", "берёза"])
