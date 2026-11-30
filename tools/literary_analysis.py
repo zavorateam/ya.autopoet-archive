@@ -6,8 +6,8 @@ import json
 import re
 import sys
 import unicodedata
-from pathlib import Path
 from collections.abc import Sequence
+from pathlib import Path
 from typing import Any
 
 VOWELS = frozenset("аеёиоуыэюя")
