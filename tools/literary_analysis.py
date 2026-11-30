@@ -68,6 +68,7 @@ CSV_COLUMNS = (
     "meter_candidate",
     "meter_candidate_score",
     "meter_candidates",
+    "meter_candidate_status",
     "stress_marked_text",
     "stress_pattern_by_line",
     "rhyme_scheme",
@@ -75,6 +76,7 @@ CSV_COLUMNS = (
     "rhyme_analysis_status",
     "rhyme_scheme_candidate",
     "rhyme_type_candidate",
+    "rhyme_candidate_status",
     "rhyme_key_by_line",
     "rhyme_cadence_by_line",
     "analysis_engine",
@@ -277,7 +279,7 @@ def infer_meter(patterns: Sequence[str]) -> dict[str, Any]:
     if top is None:
         status = "insufficient_stress_data"
         selected = None
-        confidence = None
+        fit_score = None
     else:
         margin = top["score"] - second_score
         if top["score"] >= 0.74 and margin >= 0.07 and top["analysed_lines"] >= 3:
