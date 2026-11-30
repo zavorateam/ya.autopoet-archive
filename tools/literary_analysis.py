@@ -633,10 +633,12 @@ def write_jsonl(rows: Sequence[dict[str, Any]], output: Path) -> None:
 def create_accentizer(model_name: str, model_cache: Path) -> tuple[Accentizer, dict[str, str]]:
     try:
         ruaccent_module = import_module("ruaccent")
+        hub_module = import_module("huggingface_hub")
         accentizer_type = cast(Any, getattr(ruaccent_module, "RUAccent"))
+        snapshot_download = cast(Any, getattr(hub_module, "snapshot_download"))
     except (ImportError, AttributeError) as exc:
         raise RuntimeError(
-            "RUAccent is not installed. Install the pinned literary extra: "
+            "RUAccent and huggingface_hub are required. Install the pinned literary extra: "
             "python -m pip install -e '.[literary]'"
         ) from exc
     try:
@@ -647,25 +649,58 @@ def create_accentizer(model_name: str, model_cache: Path) -> tuple[Accentizer, d
         raise RuntimeError(
             f"Expected ruaccent=={DEFAULT_RUACCENT_VERSION}, found {engine_version}"
         )
-    accentizer = accentizer_type()
+
     model_cache.mkdir(parents=True, exist_ok=True)
+    required_files = [
+        "dictionary/omographs.json.gz",
+        "dictionary/yo_words.json.gz",
+        "dictionary/yo_homographs.json.gz",
+        "dictionary/accents.json.gz",
+    ]
+    model_directories = [
+        "nn/nn_accent",
+        "nn/nn_yo_homograph_resolver",
+        f"nn/nn_omograph/{model_name}",
+        "nn/nn_stress_usage_predictor",
+    ]
+    snapshot_download(
+        repo_id=RUACCENT_MODEL_REPOSITORY,
+        revision=RUACCENT_MODEL_REVISION,
+        local_dir=str(model_cache),
+        allow_patterns=required_files + [f"{directory}/*" for directory in model_directories],
+        ignore_patterns=["nn/nn_accent/big.onnx"],
+    )
+
+    accentizer = accentizer_type()
     accentizer.load(
         omograph_model_size=model_name,
         use_dictionary=True,
         device="CPU",
+        repo=RUACCENT_MODEL_REPOSITORY,
         workdir=str(model_cache),
         tiny_mode=False,
     )
+    smoke_text = "на двери висит замок"
+    smoke_output = accentizer.process_all(smoke_text)
+    if "+" not in smoke_output:
+        raise RuntimeError(
+            "RUAccent loaded but did not return any primary-stress marks "
+            "for the smoke-test sentence."
+        )
     return cast(Accentizer, accentizer), {
         "name": "RUAccent",
         "version": engine_version,
         "model": model_name,
+        "model_repository": RUACCENT_MODEL_REPOSITORY,
+        "model_revision": RUACCENT_MODEL_REVISION,
         "device": "CPU",
         "analysis_version": ANALYSIS_VERSION,
         "meter_engine": "metrical-foot-template-fit",
         "rhyme_engine": "project-russian-g2p-v1",
+        "smoke_test_text": smoke_text,
+        "smoke_test_output": smoke_output,
+        "smoke_test_primary_stress_mark_seen": "true",
     }
-
 
 def command_validate(args: argparse.Namespace) -> int:
     rows = load_jsonl(args.dataset)
