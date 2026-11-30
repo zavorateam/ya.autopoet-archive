@@ -13,7 +13,7 @@ class LiteraryAnalysisTests(unittest.TestCase):
             "line_count": 2,
             "word_count": 2,
             "syllable_count_by_line": [2, 1],
-            "line_end_words": ["ма", "лес"],
+            "line_end_words": ["ма-ма", "лес"],
         })
 
     def test_line_end_word_ignores_punctuation(self) -> None:
