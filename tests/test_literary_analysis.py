@@ -9,8 +9,7 @@ from tools.literary_analysis import (
 
 class LiteraryAnalysisTests(unittest.TestCase):
     def test_syllable_count_is_vowel_count(self) -> None:
-        self.assertEqual(inspect_text("Ма-ма
-лес"), {
+        self.assertEqual(inspect_text("Ма-ма\nлес"), {
             "line_count": 2,
             "word_count": 2,
             "syllable_count_by_line": [2, 1],
