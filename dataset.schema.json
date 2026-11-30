@@ -219,14 +219,6 @@
         "null"
       ]
     },
-    "meter_candidate_confidence": {
-      "type": [
-        "number",
-        "null"
-      ],
-      "minimum": 0,
-      "maximum": 1
-    },
     "meter_candidates": {
       "type": [
         "array",
@@ -288,6 +280,55 @@
       }
     },
     "analysis_timestamp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "meter_candidate_score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "meter_candidate_status": {
+      "type": "string",
+      "enum": [
+        "not_run",
+        "machine_candidate",
+        "ambiguous",
+        "insufficient_stress_data",
+        "no_full_text"
+      ]
+    },
+    "rhyme_candidate_status": {
+      "type": "string",
+      "enum": [
+        "not_run",
+        "machine_candidate",
+        "insufficient_stress_data",
+        "no_exact_phonetic_pairs",
+        "no_full_text"
+      ]
+    },
+    "rhyme_known_endings": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "rhyme_candidate_pairs": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "analysis_version": {
       "type": [
         "string",
         "null"
