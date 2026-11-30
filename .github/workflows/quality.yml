@@ -28,7 +28,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ${{ runner.temp }}/hf-home
-          key: ruaccent-${{ runner.os }}-1.6.0-turbo3.1-v1
+          key: ruaccent-${{ runner.os }}-1.6.0-turbo3.1-b78ae5ea
       - name: Install project and pinned analysis dependencies
         run: python -m pip install -e ".[dev,literary]"
       - name: Compile Python sources
