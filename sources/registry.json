@@ -125,6 +125,23 @@
       "rights_status": "not_assessed",
       "fetchable": false,
       "capture_note": "PDF is retained as a manually reviewed citation; the standard-library HTML fetcher does not parse PDF binaries."
+    },
+    {
+      "id": "azimuth_2022_autopoet",
+      "url": "https://azimuth.ru/uploads/ckeditor/attachments/480/vash_azimut_57.pdf",
+      "title": "Стихи ИИ",
+      "published_at": "2022-08-25",
+      "publisher": "Журнал «ВашАзимут», № 9 (57), сентябрь 2022",
+      "author_credit": "Текст: Михаил Ведмедь",
+      "source_kind": "publisher_magazine_section",
+      "attribution_level": "explicit_context",
+      "evidence": "Раздел на печатных страницах 68–69 прямо описывает подборку как произведения Яндекс.Автопоэта; вступление на стр. 68 объясняет происхождение строк из поисковых запросов и устройство сервиса. Визуально отделяются 15 блоков строк.",
+      "rights_status": "permission_required",
+      "rights_note": "В выходных данных журнала указано: перепечатка материалов возможна только с письменного разрешения редакции. Полные тексты в датасет не копируются до получения разрешения.",
+      "page_range": "68-69",
+      "page_count": 84,
+      "fetchable": false,
+      "capture_note": "PDF доступен по публичному URL; двустраничная подборка описана и каталогизирована вручную. Не публиковать бинарную копию и полные тексты без разрешения."
     }
   ]
 }

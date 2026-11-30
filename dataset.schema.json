@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zavorateam/ya.autopoet-archive/blob/main/dataset.schema.json",
+  "title": "Yandex Autopoet research catalogue record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "text",
+    "provenance_status",
+    "form",
+    "meter",
+    "rhyme_scheme",
+    "rights_status",
+    "eligible_for_training"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "id": {"type": "string", "minLength": 1},
+    "text": {"type": ["string", "null"]},
+    "text_path": {"type": ["string", "null"]},
+    "provenance_status": {
+      "enum": ["confirmed", "partial_match", "candidate", "publisher_attributed"]
+    },
+    "content_kind": {"type": ["string", "null"]},
+    "form": {"type": ["string", "null"]},
+    "form_analysis_status": {"type": ["string", "null"]},
+    "line_count": {"type": ["integer", "null"], "minimum": 1},
+    "word_count": {"type": ["integer", "null"], "minimum": 0},
+    "syllable_count_by_line": {
+      "type": ["array", "null"],
+      "items": {"type": "integer", "minimum": 0}
+    },
+    "line_end_words": {
+      "type": ["array", "null"],
+      "items": {"type": ["string", "null"]}
+    },
+    "meter": {"type": ["string", "null"]},
+    "meter_analysis_status": {"type": ["string", "null"]},
+    "rhyme_scheme": {"type": ["string", "null"]},
+    "rhyme_type": {"type": ["string", "null"]},
+    "rhyme_analysis_status": {"type": ["string", "null"]},
+    "source_ids": {"type": "array", "items": {"type": "string"}},
+    "source_records": {"type": "array", "items": {"type": "object"}},
+    "source_page": {"type": ["integer", "null"]},
+    "source_block": {"type": ["integer", "null"]},
+    "transcription_status": {"type": ["string", "null"]},
+    "uniqueness_status": {"type": ["string", "null"]},
+    "rights_status": {"type": "string"},
+    "eligible_for_training": {"type": "boolean"},
+    "literary_annotation_note": {"type": ["string", "null"]},
+    "notes": {"type": ["string", "null"]}
+  },
+  "additionalProperties": true
+}
