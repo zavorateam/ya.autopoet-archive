@@ -8,7 +8,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["mypy>=1.10", "ruff>=0.6"]
-literary = ["ruaccent==1.6.0"]
+literary = ["ruaccent==1.6.0", "huggingface_hub>=0.23"]
 
 [tool.ruff]
 line-length = 100
