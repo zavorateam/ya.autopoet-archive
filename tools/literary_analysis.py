@@ -7,7 +7,8 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
-from typing import Any, Sequence
+from collections.abc import Sequence
+from typing import Any
 
 VOWELS = frozenset("аеёиоуыэюя")
 WORD_PATTERN = re.compile(r"[^\W_]+(?:-[^\W_]+)*", re.UNICODE)
@@ -57,9 +58,9 @@ def stress_rhyme_signature(word: str) -> str | None:
     positions: list[int] = []
     syllables = sum(char in VOWELS for char in normalized)
     for index, char in enumerate(normalized):
-        if char == "ё":
-            positions.append(index)
-        elif char in VOWELS and index + 1 < len(normalized) and normalized[index + 1] == ACUTE:
+        if char == "ё" or (
+            char in VOWELS and index + 1 < len(normalized) and normalized[index + 1] == ACUTE
+        ):
             positions.append(index)
     if len(positions) == 1:
         start = positions[0]
@@ -102,7 +103,7 @@ def load_jsonl(path: Path) -> list[dict[str, Any]]:
             except json.JSONDecodeError as exc:
                 raise ValueError(f"{path}:{line_number}: invalid JSON: {exc}") from exc
             if not isinstance(value, dict):
-                raise ValueError(f"{path}:{line_number}: JSONL item must be an object")
+                raise TypeError(f"{path}:{line_number}: JSONL item must be an object")
             rows.append(value)
     return rows
 
