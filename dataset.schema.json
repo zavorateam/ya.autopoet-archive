@@ -15,41 +15,284 @@
     "eligible_for_training"
   ],
   "properties": {
-    "schema_version": {"const": "1.0"},
-    "id": {"type": "string", "minLength": 1},
-    "text": {"type": ["string", "null"]},
-    "text_path": {"type": ["string", "null"]},
-    "provenance_status": {
-      "enum": ["confirmed", "partial_match", "candidate", "publisher_attributed"]
+    "schema_version": {
+      "const": "1.0"
     },
-    "content_kind": {"type": ["string", "null"]},
-    "form": {"type": ["string", "null"]},
-    "form_analysis_status": {"type": ["string", "null"]},
-    "line_count": {"type": ["integer", "null"], "minimum": 1},
-    "word_count": {"type": ["integer", "null"], "minimum": 0},
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "provenance_status": {
+      "enum": [
+        "confirmed",
+        "partial_match",
+        "candidate",
+        "publisher_attributed"
+      ]
+    },
+    "content_kind": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "form": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "form_analysis_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "line_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "word_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
     "syllable_count_by_line": {
-      "type": ["array", "null"],
-      "items": {"type": "integer", "minimum": 0}
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
     },
     "line_end_words": {
-      "type": ["array", "null"],
-      "items": {"type": ["string", "null"]}
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
     },
-    "meter": {"type": ["string", "null"]},
-    "meter_analysis_status": {"type": ["string", "null"]},
-    "rhyme_scheme": {"type": ["string", "null"]},
-    "rhyme_type": {"type": ["string", "null"]},
-    "rhyme_analysis_status": {"type": ["string", "null"]},
-    "source_ids": {"type": "array", "items": {"type": "string"}},
-    "source_records": {"type": "array", "items": {"type": "object"}},
-    "source_page": {"type": ["integer", "null"]},
-    "source_block": {"type": ["integer", "null"]},
-    "transcription_status": {"type": ["string", "null"]},
-    "uniqueness_status": {"type": ["string", "null"]},
-    "rights_status": {"type": "string"},
-    "eligible_for_training": {"type": "boolean"},
-    "literary_annotation_note": {"type": ["string", "null"]},
-    "notes": {"type": ["string", "null"]}
+    "meter": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "meter_analysis_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rhyme_scheme": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rhyme_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rhyme_analysis_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_records": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "source_page": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "source_block": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "transcription_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "uniqueness_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rights_status": {
+      "type": "string"
+    },
+    "eligible_for_training": {
+      "type": "boolean"
+    },
+    "literary_annotation_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rights_evidence": {
+      "type": "object"
+    },
+    "stress_marked_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stress_pattern_by_line": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "syllable_stress_by_line": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "meter_candidate": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "meter_candidate_confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "meter_candidates": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object"
+      }
+    },
+    "rhyme_key_by_line": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "rhyme_scheme_candidate": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rhyme_type_candidate": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rhyme_cadence_by_line": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "analysis_engine": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "analysis_warnings": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "analysis_timestamp": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
   },
   "additionalProperties": true
 }
