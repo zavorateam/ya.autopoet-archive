@@ -1,16 +1,11 @@
 # Raw source register
 
-This directory records source provenance and acquisition policy.
+This directory contains provenance data and text-only transcriptions of permitted Yandex Autopoet outputs. The source PDF is referenced, not mirrored.
 
-- `sources/registry.json` is the canonical source registry copy used by the root dataset.
-- Original URLs, publisher, publication date, attribution strength, page references and rights restrictions are recorded there.
-- No source page is treated as proof of a specific poem unless the exact text and line order are matched.
-- No complete third-party PDF or magazine text is mirrored here without permission or a suitable licence.
+- sources/registry.json mirrors the canonical source registry.
+- sources/azimuth_2022/transcriptions/ contains the 14 unique poem texts transcribed from the 15 visibly separated blocks in ВашАзимут, issue 9 (57), printed pages 68–69.
+- The one repeated block (page 69, block 1) is linked to the existing legacy-0016 record rather than duplicated.
+- The reported Yandex permission applies to Autopoet output texts only. It does not cover the magazine's layout, design, illustrations, editorial introduction or complete PDF.
+- The permission is not treated as a model-training licence.
 
-## Manual captures
-
-The magazine `ВашАзимут`, issue 9 (57), September 2022, contains a section titled «Стихи ИИ» on printed pages 68–69. The issue's colophon states that reprinting materials requires written permission. Fifteen visually separated blocks are catalogued in `dataset.jsonl` as metadata-only records. Their texts are deliberately not reproduced; uniqueness against the older archive is not yet checked.
-
-## Reproducibility
-
-The public source URLs are in the registry. Snapshots must be added only after checking terms, redirects, file type and size. Do not commit cookies, tokens, private search history or user data.
+The source registry records the permission basis as a repository-owner report dated 2026-12-01. The authorization document itself is held outside this repository.

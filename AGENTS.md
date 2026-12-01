@@ -67,3 +67,17 @@ eligible_for_training может быть true только при одновр�
 - Не изменять main напрямую.
 - Не удалять исходные тексты до проверки, что их байты сохранены под новым путём.
 - Не создавать PR с неподтверждёнными текстами как verified или training-ready.
+
+
+## Literary feature extraction
+
+- CI runs python -m tools.literary_analysis extract and stores JSONL/CSV outputs as the literary-features workflow artifact.
+- Vowel counts are structural approximations, not metrical proof.
+- Metre/rhyme require explicit stress evidence; unmarked multisyllabic words stay unknown. Automated conclusions are candidates, not verified literary annotations.
+- Do not add a remote stress model to the CI runtime unless its package, model revision, licence, checksum and resource profile are pinned and reviewed.
+
+## Republish permission scope
+
+- Repository owner reports permission from Yandex, dated 2026-12-01, to republish Yandex Autopoet output texts. The repository records this as an owner-reported fact; the authorization document itself is not stored here.
+- Scope is limited to output texts. Do not copy the magazine's layout, design, illustrations, editorial introduction or full PDF.
+- Republication permission is not a training licence. Keep eligible_for_training=false without separate explicit training permission and confirmed provenance.

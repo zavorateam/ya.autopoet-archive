@@ -1,4 +1,4 @@
-name: Python quality gates
+name: Python quality and literary feature extraction
 
 on:
   push:
@@ -27,9 +27,25 @@ jobs:
         run: python -m compileall -q tools tests
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
-      - name: Validate root dataset and CSV
+      - name: Validate source dataset and CSV
         run: python -m tools.literary_analysis validate dataset.jsonl --csv dataset.csv
+      - name: Extract literary feature catalogue
+        run: |
+          mkdir -p build
+          python -m tools.literary_analysis extract dataset.jsonl --output build/literary_features.jsonl --csv build/literary_features.csv
+      - name: Validate deterministic extraction
+        run: python -m tools.literary_analysis validate dataset.jsonl --csv dataset.csv --features build/literary_features.jsonl
       - name: Lint
         run: ruff check tools tests
       - name: Strict type checking
         run: mypy --strict tools tests
+      - name: Upload literary feature exports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: literary-features
+          path: |
+            build/literary_features.jsonl
+            build/literary_features.csv
+          if-no-files-found: warn
+          retention-days: 30
