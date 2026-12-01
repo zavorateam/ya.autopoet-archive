@@ -122,14 +122,14 @@ def _marked_words(line: str) -> list[str]:
             current.append(char)
         elif char == "+" and current:
             current.append(char)
-        elif char in "-–—" and current:
+        elif char == "-" and current:
             current.append(char)
         else:
             if current:
-                output.append("".join(current).strip("-–—"))
+                output.append("".join(current).strip("-"))
                 current = []
     if current:
-        output.append("".join(current).strip("-–—"))
+        output.append("".join(current).strip("-"))
     return [token for token in output if token]
 
 
