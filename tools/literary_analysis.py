@@ -199,7 +199,7 @@ def analyze_meter(text: str, accented_text: str | None = None) -> dict[str, Any]
     if coverage < 0.85 or usable < 3:
         return {"value": None, "status": "insufficient_stress_evidence", "confidence": round(coverage, 3),
                 "candidates": [], "known_syllables": known_total, "total_syllables": total}
-    candidates = [
+    candidates: list[dict[str, str | float]] = [
         {"meter": name, "score": round(_meter_score(patterns, foot, phase), 3)}
         for name, (foot, phase) in METRES.items()
     ]
