@@ -16,7 +16,7 @@ from typing import Any
 ANALYSIS_VERSION = "0.3.0"
 VOWELS = frozenset("аеёиоуыэюя")
 ACCENT = "\u0301"
-WORD_RE = re.compile(r"[^\W_]+(?:[-–—][^\W_]+)*", re.UNICODE)
+WORD_RE = re.compile(r"[^\W_]+(?:-[^\W_]+)*", re.UNICODE)
 FUNCTION_WORDS = frozenset(
     "а без бы в во до для за и из изо к ко ли ль на над не ни о об обо от по под при про с со у через же то"
     .split()
