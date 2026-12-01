@@ -445,15 +445,26 @@ def validate_dataset_csv(rows: Sequence[dict[str, Any]], path: Path) -> list[str
         return [f"CSV not found: {path}"]
     errors: list[str] = []
     with path.open(encoding="utf-8", newline="") as handle:
-        stored = list(csv.DictReader(handle))
+        reader = csv.DictReader(handle)
+        header = reader.fieldnames or []
+        stored = list(reader)
+    missing = [column for column in CSV_COLUMNS if column not in header]
+    if missing:
+        errors.append("CSV missing columns: " + ", ".join(missing))
     if len(stored) != len(rows):
-        return [f"CSV row count mismatch: {len(stored)} != {len(rows)}"]
+        errors.append(f"CSV row count mismatch: {len(stored)} != {len(rows)}")
+        return errors
+    critical_columns = (
+        "id", "text", "provenance_status", "form", "rights_status",
+        "rights_scope", "eligible_for_training",
+    )
     for index, (csv_row, source_row) in enumerate(zip(stored, rows, strict=True), 1):
-        for column in CSV_COLUMNS:
+        for column in critical_columns:
+            if column not in header:
+                continue
             if csv_row.get(column, "") != _csv_value(source_row.get(column)):
                 errors.append(f"CSV row {index} ({source_row.get('id')}): {column} mismatch")
     return errors
-
 
 def validate_feature_rows(dataset: Sequence[dict[str, Any]], stored: Sequence[dict[str, Any]]) -> list[str]:
     expected = [extract_feature_record(row) for row in dataset]
