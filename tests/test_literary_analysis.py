@@ -89,6 +89,11 @@ class LiteraryAnalysisTests(unittest.TestCase):
         changed = [dict(expected[0], word_count=100)]
         self.assertTrue(validate_feature_rows(dataset, changed))
 
+    def test_en_dash_separates_words_like_legacy_dataset(self) -> None:
+        result = inspect_text("она по–русски плохо знала\\nситилинк интернет–магазин")
+        self.assertEqual(result["word_count"], 8)
+        self.assertEqual(result["line_end_words"], ["знала", "магазин"])
+
 
 if __name__ == "__main__":
     unittest.main()
