@@ -17,10 +17,11 @@ ANALYSIS_VERSION = "0.3.0"
 VOWELS = frozenset("аеёиоуыэюя")
 ACCENT = "\u0301"
 WORD_RE = re.compile(r"[^\W_]+(?:-[^\W_]+)*", re.UNICODE)
-FUNCTION_WORDS = frozenset(
-    "а без бы в во до для за и из изо к ко ли ль на над не ни о об обо от по под при про с со у через же то"
-    .split()
-)
+FUNCTION_WORDS = frozenset([
+    "а", "без", "бы", "в", "во", "до", "для", "за", "и", "из", "изо",
+    "к", "ко", "ли", "ль", "на", "над", "не", "ни", "о", "об", "обо",
+    "от", "по", "под", "при", "про", "с", "со", "у", "через", "же", "то",
+])
 METRES: dict[str, tuple[int, int]] = {
     "trochee": (2, 0), "iamb": (2, 1), "dactyl": (3, 0),
     "amphibrach": (3, 1), "anapest": (3, 2),
@@ -118,11 +119,12 @@ def _marked_words(line: str) -> list[str]:
     output: list[str] = []
     current: list[str] = []
     for char in line:
-        if char.isalpha() or unicodedata.category(char).startswith("M"):
-            current.append(char)
-        elif char == "+" and current:
-            current.append(char)
-        elif char == "-" and current:
+        if (
+            char.isalpha()
+            or unicodedata.category(char).startswith("M")
+            or (char == "+" and current)
+            or (char == "-" and current)
+        ):
             current.append(char)
         else:
             if current:
